@@ -1,0 +1,790 @@
+accession,species_taxid,organism_name,seq_rel_date,assembly_level,version_status,asm_not_live_date,assembly_type,genome_rep,asm_name,source,genome_size,genome_size_ungapped,scaffold_count,contig_count
+GCA_963693495.1,7098,Malacosoma neustria,2023-12-06,Chromosome,latest,na,haploid,Full,ilMalNeus2.1,current,567718570,567706170,36,98
+GCA_963693485.1,7098,Malacosoma neustria,2023-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilMalNeus2.1 alternate haplotype,current,486537523,486537523,1591,1591
+GCA_949775005.1,43337,Orthosia gothica,2023-04-08,Chromosome,latest,na,haploid,Full,ilOrtGoth1.1,current,1065114528,1064953728,337,1141
+GCA_949774995.1,43337,Orthosia gothica,2023-04-09,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilOrtGoth1.1 alternate haplotype,current,978787205,978774605,2994,3057
+GCA_905163515.1,78897,Lymantria monacha,2021-01-28,Chromosome,replaced,2022-02-02,haploid,Full,ilLymMona1.1,historical,915653161,915651461,30,47
+GCA_905163525.1,78897,Lymantria monacha,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilLymMona1.1 alternate haplotype,current,895530976,895530763,2021,2033
+GCA_905163515.2,78897,Lymantria monacha,2022-02-02,Chromosome,latest,na,haploid,Full,ilLymMona1.2,current,915653161,915651461,30,47
+GCA_950370565.1,79499,Lacanobia oleracea,2023-05-02,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilLacOler1.1 alternate haplotype,current,758447639,758447439,736,737
+GCA_950371165.1,79499,Lacanobia oleracea,2023-05-02,Chromosome,latest,na,haploid,Full,ilLacOler1.1,current,817314537,817298737,75,154
+GCA_905404145.1,82595,Biston betularia,2021-04-15,Chromosome,replaced,2022-02-02,haploid,Full,ilBisBetu1.1,historical,404509252,404505852,32,43
+GCA_905404215.1,82595,Biston betularia,2021-04-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilBisBetu1.1 alternate haplotype,current,404631406,404631406,568,568
+GCA_905404145.2,82595,Biston betularia,2022-02-02,Chromosome,latest,na,haploid,Full,ilBisBetu1.2,current,404509252,404505852,32,43
+GCA_945859725.1,104428,Drepana falcataria,2022-07-22,Chromosome,latest,na,haploid,Full,ilDreFalc1.1,current,326729860,326729260,31,34
+GCA_945859695.1,104428,Drepana falcataria,2022-09-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilDreFalc1.1 alternate haplotype,current,323433285,323433285,138,138
+GCA_907269045.1,104447,Idaea aversata,2021-05-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilIdaAver1.1 alternate haplotype,current,433907406,433907406,315,315
+GCA_907269075.1,104447,Idaea aversata,2021-05-19,Chromosome,latest,na,haploid,Full,ilIdaAver1.1,current,436713420,436711620,30,36
+GCA_951215995.1,104449,Idaea straminata,2023-05-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilIdaStra1.1 alternate haplotype,current,402302208,402302208,419,419
+GCA_951213275.1,104449,Idaea straminata,2023-05-11,Chromosome,latest,na,haploid,Full,ilIdaStra1.1,current,411282872,411276272,34,67
+GCA_932527285.1,104457,Ecliptopera silaceata,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilEclSila1.1 alternate haplotype,current,315614973,315614973,248,248
+GCA_932527185.1,104457,Ecliptopera silaceata,2022-03-23,Chromosome,latest,na,haploid,Full,ilEclSila1.1,current,316535149,316533949,40,46
+GCA_912999755.1,104460,Hydriomena furcata,2021-08-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilHydFurc1.1 alternate haplotype,current,421170847,421170847,199,199
+GCA_912999785.1,104460,Hydriomena furcata,2021-08-18,Chromosome,latest,na,haploid,Full,ilHydFurc1.1,current,423302054,423296254,34,54
+GCA_976915725.1,104468,Archiearis parthenias,2025-10-11,Chromosome,latest,na,haploid,Full,ilArcPart1.hap1.1,current,528462204,528425504,87,275
+GCA_976918345.1,104468,Archiearis parthenias,2025-10-26,Scaffold,latest,na,haploid,Full,ilArcPart1.hap2.1,current,426172486,426171486,61,68
+GCA_964258755.1,104470,Colotois pennaria,2024-08-30,Scaffold,latest,na,haploid,Full,ilColPena1.hap2.1,current,449256993,449254993,59,69
+GCA_964258875.1,104470,Colotois pennaria,2024-09-01,Chromosome,latest,na,haploid,Full,ilColPena1.hap1.1,current,449441475,449437675,42,61
+GCA_905404195.1,104474,Erannis defoliaria,2021-04-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilEraDefo1.1 alternate haplotype,current,518526686,518526686,1029,1029
+GCA_905404285.1,104474,Erannis defoliaria,2021-04-15,Chromosome,replaced,2022-10-16,haploid,Full,ilEraDefo1.1,historical,522356532,522344432,37,90
+GCA_905404285.2,104474,Erannis defoliaria,2022-10-14,Chromosome,latest,na,haploid,Full,ilEraDefo1.2,current,522356532,522344432,37,90
+GCA_914767795.1,104476,Agriopis aurantiaria,2021-09-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrAura1.1 alternate haplotype,current,482878758,482878758,550,550
+GCA_914767915.1,104476,Agriopis aurantiaria,2021-09-16,Chromosome,latest,na,haploid,Full,ilAgrAura1.1,current,485369969,485359069,30,65
+GCA_946251855.1,104486,Alsophila aescularia,2022-09-12,Chromosome,latest,na,haploid,Full,ilAlsAesc1.1,current,901596142,901573942,28,139
+GCA_946251895.1,104486,Alsophila aescularia,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilAlsAesc1.1 alternate haplotype,current,897150441,897150441,2891,2891
+GCA_905163495.1,116126,Cosmia trapezina,2021-01-28,Chromosome,replaced,2022-02-02,haploid,Full,ilCosTrap1.1,historical,825172178,825138693,62,266
+GCA_905163595.1,116126,Cosmia trapezina,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilCosTrap1.1 alternate haplotype,current,884050094,884048521,2655,2723
+GCA_905163495.2,116126,Cosmia trapezina,2022-02-02,Chromosome,replaced,2022-10-26,haploid,Full,ilCosTrap1.2,historical,825172178,825138693,62,266
+GCA_905163495.3,116126,Cosmia trapezina,2022-10-25,Chromosome,latest,na,haploid,Full,ilCosTrap1.3,current,825172178,825138693,62,266
+GCA_914767805.1,116130,Eupsilia transversa,2021-09-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupTran1.1 alternate haplotype,current,428608692,428608692,165,165
+GCA_914767815.1,116130,Eupsilia transversa,2021-09-16,Chromosome,latest,na,haploid,Full,ilEupTran1.1,current,466907300,466901400,32,51
+GCA_028566835.1,119269,Endromis versicolora,2023-02-09,Scaffold,suppressed,2023-02-21,haploid,Full,Ectoedemia_sp.v1,historical,364625001,364620319,43642,44019
+GCA_964306285.1,119269,Endromis versicolora,2024-11-07,Chromosome,latest,na,haploid,Full,ilEndVers1.hap1.1,current,391897325,391887725,49,97
+GCA_964306385.1,119269,Endromis versicolora,2024-11-07,Scaffold,latest,na,haploid,Full,ilEndVers1.hap2.1,current,391443228,391436228,47,82
+GCA_964263865.1,151326,Lasiocampa quercus,2024-09-15,Chromosome,latest,na,haploid,Full,ilLasQuer1.hap1.1,current,566079434,566046434,29,194
+GCA_964263925.1,151326,Lasiocampa quercus,2024-09-15,Scaffold,latest,na,haploid,Full,ilLasQuer1.hap2.1,current,523834297,523823897,44,96
+GCA_949125135.1,174269,Alcis repandata,2023-03-10,Chromosome,latest,na,haploid,Full,ilAlcRepa2.1,current,396357622,396343422,42,113
+GCA_949125585.1,174269,Alcis repandata,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilAlcRepa2.1 alternate haplotype,current,371379186,371379186,716,716
+GCA_947561695.1,179666,Tyria jacobaeae,2022-12-11,Chromosome,latest,na,haploid,Full,ilTyrJaco4.1,current,589679721,589662721,55,140
+GCA_947561705.1,179666,Tyria jacobaeae,2022-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilTyrJaco4.1 alternate haplotype,current,579757481,579757481,554,554
+GCA_932294365.1,179674,Diachrysia chrysitis,2022-03-11,Chromosome,latest,na,haploid,Full,ilDiaChry1.1,current,386364714,386364514,41,42
+GCA_932294375.1,179674,Diachrysia chrysitis,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilDiaChry1.1 alternate haplotype,current,385757801,385757801,162,162
+GCA_932301435.1,190331,Agriopis marginaria,2022-03-11,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAgrMarg1.1 alternate haplotype,current,502488742,502488542,522,523
+GCA_932305915.1,190331,Agriopis marginaria,2022-03-11,Chromosome,latest,na,haploid,Full,ilAgrMarg1.1,current,500879769,500875569,31,52
+GCA_964188205.1,190335,Abraxas sylvata,2024-06-19,Scaffold,latest,na,haploid,Full,ilAbrSylv1.hap2.1,current,428863778,428843978,75,174
+GCA_964187985.1,190335,Abraxas sylvata,2024-06-21,Chromosome,latest,na,haploid,Full,ilAbrSylv1.hap1.1,current,475200814,475160614,59,260
+GCA_963691955.1,190337,Chloroclystis v-ata,2023-12-06,Chromosome,latest,na,haploid,Full,ilChlVata1.1,current,275352430,275350830,20,28
+GCA_963691915.1,190337,Chloroclystis v-ata,2023-12-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilChlVata1.1 alternate haplotype,current,256755324,256755324,132,132
+GCA_976986405.1,190339,Cyclophora puppillaria,2025-10-14,Chromosome,latest,na,haploid,Full,ilCycPupp1.hap1.1,current,295484078,295481778,43,58
+GCA_976986365.1,190339,Cyclophora puppillaria,2025-10-26,Scaffold,latest,na,haploid,Full,ilCycPupp1.hap2.1,current,293642092,293640792,34,41
+GCA_963565295.1,190347,Epirrhoe alternata,2023-10-24,Chromosome,latest,na,haploid,Full,ilEpiAlte1.1,current,358478584,358478584,39,39
+GCA_963565885.1,190347,Epirrhoe alternata,2023-10-25,Contig,latest,na,alternate-pseudohaplotype,Full,ilEpiAlte1.1 alternate haplotype,current,355223497,355223497,127,127
+GCA_965614545.1,190347,Epirrhoe alternata,2025-07-08,Chromosome,latest,na,haploid,Full,ilEpiAlte4.hap1.1,current,357465052,357459552,59,89
+GCA_965614555.1,190347,Epirrhoe alternata,2025-07-08,Chromosome,latest,na,haploid,Full,ilEpiAlte4.hap2.1,current,358539485,358532485,48,86
+GCA_965250385.1,190354,Idaea seriata,2025-04-20,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilIdaSeri2.1 alternate haplotype,current,338954918,338954630,9036,9040
+GCA_965250435.1,190354,Idaea seriata,2025-04-20,Chromosome,latest,na,haploid,Full,ilIdaSeri2.1,current,391197971,391173771,72,298
+GCA_911728505.1,190356,Peribatodes rhomboidaria,2021-07-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilPerRhom1.1 alternate haplotype,current,489305594,489305594,1530,1530
+GCA_911728515.1,190356,Peribatodes rhomboidaria,2021-08-05,Chromosome,latest,na,haploid,Full,ilPerRhom1.1,current,499713095,499704895,36,59
+GCA_965614365.1,190356,Peribatodes rhomboidaria,2025-07-08,Chromosome,latest,na,haploid,Full,ilPerRhom2.hap2.1,current,484274406,484271906,65,82
+GCA_965614375.1,190356,Peribatodes rhomboidaria,2025-07-08,Chromosome,latest,na,haploid,Full,ilPerRhom2.hap1.1,current,484314031,484312131,45,58
+GCA_958496195.1,190366,Timandra comae,2023-07-18,Chromosome,latest,na,haploid,Full,ilTimComa1.1,current,334357532,334347132,39,91
+GCA_958496285.1,190366,Timandra comae,2023-07-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilTimComa1.1 alternate haplotype,current,330128511,330128511,568,568
+GCA_965225905.1,190369,Xanthorhoe ferrugata,2025-03-28,Chromosome,latest,na,haploid,Full,ilXanFerr1.hap1.1,current,341752689,341702889,41,305
+GCA_965226595.1,190369,Xanthorhoe ferrugata,2025-03-28,Scaffold,latest,na,haploid,Full,ilXanFerr1.hap2.1,current,305898736,305883636,35,126
+GCA_965178675.1,204503,Charissa obscurata,2025-03-04,Scaffold,latest,na,haploid,Full,ilChaObsc1.hap2.1,current,616816450,616782250,231,570
+GCA_965178735.1,204503,Charissa obscurata,2025-03-04,Chromosome,latest,na,haploid,Full,ilChaObsc1.hap1.1,current,669177504,669125304,118,554
+GCA_964194435.1,214030,Anaplectoides prasina,2024-06-28,Chromosome,latest,na,haploid,Full,ilAnaPras2.1,current,513691458,513684658,138,172
+GCA_965132145.1,214030,Anaplectoides prasina,2025-02-10,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAnaPras2.1 alternate haplotype,current,543820080,543778880,2126,2332
+GCA_964276645.1,214073,Calophasia lunula,2024-10-25,Scaffold,latest,na,haploid,Full,ilCalLunu1.hap2.1,current,580995609,580981409,107,178
+GCA_964276575.1,214073,Calophasia lunula,2024-10-28,Chromosome,latest,na,haploid,Full,ilCalLunu1.hap1.1,current,585347038,585322438,69,192
+GCA_977035715.1,214139,Eupithecia assimilata,2025-11-13,Scaffold,latest,na,haploid,Full,ilEupAssi1.hap2.1,current,488172407,488168307,47,72
+GCA_977035785.1,214139,Eupithecia assimilata,2025-11-13,Chromosome,latest,na,haploid,Full,ilEupAssi1.hap1.1,current,490700010,490696010,38,59
+GCA_914767565.1,214171,Hydraecia micacea,2021-09-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilHydMica1.1 alternate haplotype,current,503427563,503427563,369,369
+GCA_914767645.1,214171,Hydraecia micacea,2021-09-16,Chromosome,latest,na,haploid,Full,ilHydMica1.1,current,562425167,562419167,35,53
+GCA_905220345.1,214277,Noctua pronuba,2021-02-14,Contig,latest,na,alternate-pseudohaplotype,Full,ilNocPron1.1 alternate haplotype,current,487823627,487823627,224,224
+GCA_905220335.1,214277,Noctua pronuba,2021-02-16,Chromosome,latest,na,haploid,Full,ilNocPron1.1,current,529179202,529173214,49,74
+GCA_932526455.1,214311,Phragmatobia fuliginosa,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilPhrFuli1.1 alternate haplotype,current,630605175,630605175,187,187
+GCA_932526445.1,214311,Phragmatobia fuliginosa,2022-03-23,Chromosome,latest,na,haploid,Full,ilPhrFuli1.1,current,629441928,629433728,32,73
+GCA_949987725.1,215162,Agrotis exclamationis,2023-04-29,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAgrExcl1.1 alternate haplotype,current,663529244,663528444,597,601
+GCA_950005045.1,215162,Agrotis exclamationis,2023-05-01,Chromosome,latest,na,haploid,Full,ilAgrExcl1.1,current,725057593,725016793,81,285
+GCA_963564065.1,216862,Eupithecia subfuscata,2023-10-24,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupSubf1.1 alternate haplotype,current,459384086,459384086,387,387
+GCA_963564075.1,216862,Eupithecia subfuscata,2023-10-24,Chromosome,latest,na,haploid,Full,ilEupSubf1.1,current,505905295,505895495,56,105
+GCA_964332305.1,233843,Synanthedon spheciformis,2024-11-07,Scaffold,latest,na,haploid,Full,ilSynSphe1.hap2.1,current,372399648,372385848,72,141
+GCA_964332195.1,233843,Synanthedon spheciformis,2024-11-08,Chromosome,latest,na,haploid,Full,ilSynSphe1.hap1.1,current,388573251,388556651,43,126
+GCA_949802565.1,247947,Epirrita christyi,2023-04-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilEpiChri1.1 alternate haplotype,current,429243604,429243604,957,957
+GCA_951392215.1,247947,Epirrita christyi,2023-05-13,Chromosome,latest,na,haploid,Full,ilEpiChri1.1,current,474153346,474133346,42,141
+GCA_905146835.1,254363,Autographa gamma,2021-01-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilAutGamm1.1 alternate haplotype,current,337172335,337172335,183,183
+GCA_905146925.1,254363,Autographa gamma,2021-01-28,Chromosome,latest,na,haploid,Full,ilAutGamm1.1,current,373051863,373044263,102,129
+GCA_946251915.1,254365,Abrostola triplasia,2022-09-12,Chromosome,latest,na,haploid,Full,ilAbrTril1.1,current,362707411,362706811,35,38
+GCA_946251925.1,254365,Abrostola triplasia,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilAbrTril1.1 alternate haplotype,current,360541132,360541132,163,163
+GCA_950370415.1,254382,Plusia festucae,2023-05-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilPluFest1.1 alternate haplotype,current,421903528,421903528,312,312
+GCA_950381575.1,254382,Plusia festucae,2023-05-02,Chromosome,latest,na,haploid,Full,ilPluFest1.1,current,422538616,422529216,37,84
+GCA_949752805.1,283834,Deilephila elpenor,2023-04-03,Chromosome,latest,na,haploid,Full,ilDeiElpe2.1,current,414050916,414040716,31,82
+GCA_949752825.1,283834,Deilephila elpenor,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilDeiElpe2.1 alternate haplotype,current,367446089,367446089,392,392
+GCA_943735985.1,287197,Sesia bembeciformis,2022-06-10,Contig,latest,na,alternate-pseudohaplotype,Full,ilSesBemb1.1 alternate haplotype,current,466228045,466228045,1883,1883
+GCA_943735995.1,287197,Sesia bembeciformis,2022-06-24,Chromosome,latest,na,haploid,Full,ilSesBemb1.1,current,477135390,477133990,44,51
+GCA_946406115.1,287200,Apoda limacodes,2022-09-12,Chromosome,latest,na,haploid,Full,ilApoLima1.1,current,800335453,800323653,30,89
+GCA_946409105.1,287200,Apoda limacodes,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilApoLima1.1 alternate haplotype,current,619830845,619830845,3503,3503
+GCA_964275195.1,287208,Adscita geryon,2024-10-25,Scaffold,latest,na,haploid,Full,ilAdsGery1.hap2.1,current,670149289,670130289,82,177
+GCA_964275185.1,287208,Adscita geryon,2024-10-28,Chromosome,latest,na,haploid,Full,ilAdsGery1.hap1.1,current,764633620,764579020,114,387
+GCA_964270605.1,287345,Zygaena purpuralis,2024-09-29,Scaffold,latest,na,haploid,Full,ilZygPurp1.hap2.1,current,399584027,399572827,49,105
+GCA_964270835.1,287345,Zygaena purpuralis,2024-09-29,Chromosome,latest,na,haploid,Full,ilZygPurp1.hap1.1,current,429520078,429497878,48,159
+GCA_907165265.1,287375,Zygaena filipendulae,2021-05-15,Contig,replaced,2021-11-22,alternate-pseudohaplotype,Full,ilZygFili1.1 alternate haplotype,historical,342800128,342800128,417,417
+GCA_907165275.1,287375,Zygaena filipendulae,2021-05-17,Chromosome,replaced,2021-11-22,haploid,Full,ilZygFili1.1,historical,365947433,365941833,57,70
+GCA_907165265.2,287375,Zygaena filipendulae,2021-11-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilZygFili1.2 alternate haplotype,current,342800128,342800128,417,417
+GCA_907165275.2,287375,Zygaena filipendulae,2021-11-18,Chromosome,latest,na,haploid,Full,ilZygFili1.2,current,365930723,365925123,55,68
+GCA_964271865.1,287375,Zygaena filipendulae,2024-10-02,Scaffold,latest,na,haploid,Full,ilZygVici1.hap2.1,current,352089735,352080335,57,104
+GCA_964271875.1,287375,Zygaena filipendulae,2024-10-03,Chromosome,latest,na,haploid,Full,ilZygVici1.hap1.1,current,352719888,352707488,63,125
+GCA_964264445.1,289281,Arctia caja,2024-09-17,Scaffold,latest,na,haploid,Full,ilArcCaja1.hap2.1,current,699204280,699175480,55,199
+GCA_964264495.1,289281,Arctia caja,2024-09-18,Chromosome,latest,na,haploid,Full,ilArcCaja1.hap1.1,current,700588415,700558415,108,258
+GCA_945859745.1,301036,Synanthedon formicaeformis,2022-07-22,Chromosome,latest,na,haploid,Full,ilSynForm1.1,current,321216854,321216054,31,35
+GCA_945859765.1,301036,Synanthedon formicaeformis,2022-09-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilSynForm1.1 alternate haplotype,current,307523041,307523041,380,380
+GCA_910589475.1,301037,Bembecia ichneumoniformis,2021-07-07,Chromosome,replaced,2022-10-16,haploid,Full,ilBemIchn1.1,historical,511395034,511385334,38,73
+GCA_910589565.1,301037,Bembecia ichneumoniformis,2021-07-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilBemIchn1.1 alternate haplotype,current,439071152,439071152,2494,2494
+GCA_910589475.2,301037,Bembecia ichneumoniformis,2022-10-14,Chromosome,latest,na,haploid,Full,ilBemIchn1.2,current,511395034,511385334,38,73
+GCA_947623135.1,301680,Synanthedon tipuliformis,2022-12-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilSynTipu2.1 alternate haplotype,current,215748239,215748239,1402,1402
+GCA_947623395.1,301680,Synanthedon tipuliformis,2022-12-19,Chromosome,latest,na,haploid,Full,ilSynTipu2.1,current,295804130,295798930,34,60
+GCA_951394265.1,310442,Cyclophora punctaria,2023-05-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilCycPunc2.1 alternate haplotype,current,299488987,299488987,197,197
+GCA_951394245.1,310442,Cyclophora punctaria,2023-06-15,Chromosome,latest,na,haploid,Full,ilCycPunc2.1,current,301466079,301458079,50,90
+GCA_905475425.1,320037,Ochropleura plecta,2021-04-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilOchPlec1.1 alternate haplotype,current,617411268,617410720,1048,1051
+GCA_905475445.1,320037,Ochropleura plecta,2021-04-15,Chromosome,latest,na,haploid,Full,ilOchPlec1.1,current,643947103,643929586,34,122
+GCA_964638615.1,326953,Euchoeca nebulata,2025-01-02,Chromosome,latest,na,haploid,Full,ilEucNebu1.hap1.1,current,416701136,416680536,66,169
+GCA_964638805.1,326953,Euchoeca nebulata,2025-01-03,Scaffold,latest,na,haploid,Full,ilEucNebu1.hap2.1,current,416059167,416039367,45,144
+GCA_977035725.1,326958,Eulithis populata,2025-11-13,Scaffold,latest,na,haploid,Full,ilEulPopu2.hap2.1,current,259339147,259338347,65,71
+GCA_977035735.1,326958,Eulithis populata,2025-11-13,Chromosome,latest,na,haploid,Full,ilEulPopu2.hap1.1,current,296600371,296599371,122,131
+GCA_947507505.1,326959,Eulithis testata,2022-12-04,Contig,latest,na,alternate-pseudohaplotype,Full,ilEulTest2.1 alternate haplotype,current,289201584,289201584,220,220
+GCA_947507515.1,326959,Eulithis testata,2022-12-06,Chromosome,latest,na,haploid,Full,ilEulTest2.1,current,308082778,308076178,35,68
+GCA_964290915.1,326962,Scotopteryx chenopodiata,2024-10-25,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilScoChen1.1 alternate haplotype,current,330729341,330673524,540,820
+GCA_964291035.1,326962,Scotopteryx chenopodiata,2024-10-28,Chromosome,latest,na,haploid,Full,ilScoChen1.1,current,337856556,337840356,78,159
+GCA_947563705.1,326963,Lycia hirtaria,2022-12-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilLycHirt1.1 alternate haplotype,current,538434053,538434053,427,427
+GCA_947563715.1,326963,Lycia hirtaria,2022-12-13,Chromosome,latest,na,haploid,Full,ilLycHirt1.1,current,551955517,551942917,19,82
+GCA_947532135.1,332931,Saturnia pavonia,2022-12-04,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilSatPavo1.1 alternate haplotype,current,459864295,459864095,417,418
+GCA_947532125.1,332931,Saturnia pavonia,2022-12-07,Chromosome,latest,na,haploid,Full,ilSatPavo1.1,current,489883575,489875575,31,71
+GCA_916999025.1,335469,Orgyia antiqua,2021-10-12,Chromosome,latest,na,haploid,Full,ilOrgAnti1.1,current,480094981,480092181,18,26
+GCA_917414775.1,335469,Orgyia antiqua,2021-10-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilOrgAnti1.1 alternate haplotype,current,419928863,419928863,341,341
+GCA_948107665.1,393326,Lomographa bimaculata,2023-01-09,Chromosome,latest,na,haploid,Full,ilLomBima1.1,current,554736081,554729081,32,67
+GCA_948107675.1,393326,Lomographa bimaculata,2023-01-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilLomBima1.1 alternate haplotype,current,539997108,539997108,1196,1196
+GCA_963675205.1,423320,Catocala nupta,2023-12-09,Chromosome,latest,na,haploid,Full,ilCatNupt1.1,current,930383026,930363026,60,160
+GCA_963675195.1,423320,Catocala nupta,2023-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilCatNupt1.1 alternate haplotype,current,866448527,866448527,860,860
+GCA_930367255.1,423510,Catocala fraxini,2022-02-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilCatFrax1.1 alternate haplotype,current,765579819,765579819,855,855
+GCA_930367265.1,423510,Catocala fraxini,2022-02-13,Chromosome,latest,na,haploid,Full,ilCatFrax1.1,current,780586440,780582740,33,47
+GCA_949316475.1,439567,Hypomecis punctinalis,2023-04-07,Chromosome,latest,na,haploid,Full,ilHypPunc1.1,current,741161698,741099698,80,390
+GCA_949316335.1,439567,Hypomecis punctinalis,2023-04-09,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilHypPunc1.1 alternate haplotype,current,713567422,713566422,2165,2170
+GCA_965282695.1,464721,Diacrisia sannio,2025-05-18,Chromosome,latest,na,haploid,Full,ilDiaSann1.hap2.1,current,724101684,724088684,51,172
+GCA_965282705.1,464721,Diacrisia sannio,2025-05-18,Chromosome,latest,na,haploid,Full,ilDiaSann1.hap1.1,current,722981476,722967676,60,188
+GCA_963082705.1,505405,Cyclophora albipunctata,2023-08-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilCycAlbi1.1 alternate haplotype,current,294894504,294894504,225,225
+GCA_963082685.1,505405,Cyclophora albipunctata,2023-08-09,Chromosome,latest,na,haploid,Full,ilCycAlbi1.1,current,319399757,319394357,40,67
+GCA_964341435.1,505408,Trichopteryx carpinata,2024-11-27,Scaffold,latest,na,haploid,Full,ilTriCarp1.hap2.1,current,476924318,476836118,222,663
+GCA_964341415.1,505408,Trichopteryx carpinata,2024-11-28,Chromosome,latest,na,haploid,Full,ilTriCarp1.hap1.1,current,477014481,476921481,469,934
+GCA_951449975.1,505411,Falcaria lacertinaria,2023-06-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilFalLace1.1 alternate haplotype,current,279683542,279683542,231,231
+GCA_951449985.1,505411,Falcaria lacertinaria,2023-06-27,Chromosome,latest,na,haploid,Full,ilFalLace1.1,current,300170511,300158711,35,94
+GCA_905220495.1,522836,Laothoe populi,2021-02-14,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilLaoPopu1.1 alternate haplotype,current,532491273,532490273,1395,1397
+GCA_905220505.1,522836,Laothoe populi,2021-02-16,Chromosome,latest,na,haploid,Full,ilLaoPopu1.1,current,576387381,576356881,32,134
+GCA_905332985.1,522848,Mimas tiliae,2021-03-11,Chromosome,latest,na,haploid,Full,ilMimTili1.1,current,477965817,477962717,29,40
+GCA_905333085.1,522848,Mimas tiliae,2021-03-21,Contig,latest,na,alternate-pseudohaplotype,Full,ilMimTili1.1 alternate haplotype,current,467764468,467764468,1054,1054
+GCA_976984725.1,524428,Macroglossum stellatarum,2025-10-21,Chromosome,latest,na,haploid,Full,ilMacStel1.hap1.1,current,471972412,471905412,103,639
+GCA_976984635.1,524428,Macroglossum stellatarum,2025-10-26,Scaffold,latest,na,haploid,Full,ilMacStel1.hap2.1,current,420252238,420214638,137,503
+GCA_958496145.1,542982,Heliothis peltigera,2023-07-17,Chromosome,latest,na,haploid,Full,ilHelPelt1.1,current,332828679,332823879,31,55
+GCA_958496135.1,542982,Heliothis peltigera,2023-07-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilHelPelt1.1 alternate haplotype,current,332084091,332084091,157,157
+GCA_976234845.1,542985,Heliothis viriplaca,2025-10-07,Chromosome,latest,na,haploid,Full,ilHelViri1.hap1.1,current,424324771,424322671,41,59
+GCA_976234795.1,542985,Heliothis viriplaca,2025-10-26,Scaffold,latest,na,haploid,Full,ilHelViri1.hap2.1,current,385284944,385282044,48,69
+GCA_949358125.1,572776,Idaea dimidiata,2023-03-10,Chromosome,latest,na,haploid,Full,ilIdaDimi2.1,current,422575458,422569058,35,67
+GCA_949358575.1,572776,Idaea dimidiata,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilIdaDimi2.1 alternate haplotype,current,419238469,419238469,225,225
+GCA_947461825.1,572857,Hemithea aestivaria,2022-12-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilHemAest2.1 alternate haplotype,current,496814523,496814523,5046,5046
+GCA_947507615.1,572857,Hemithea aestivaria,2022-12-07,Chromosome,latest,na,haploid,Full,ilHemAest2.1,current,501696139,501639539,93,376
+GCA_963082775.1,572874,Pasiphila rectangulata,2023-08-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPasRect1.1 alternate haplotype,current,575280381,575280181,980,981
+GCA_963082625.1,572874,Pasiphila rectangulata,2023-08-09,Chromosome,latest,na,haploid,Full,ilPasRect1.1,current,582497353,582486353,51,106
+GCA_951394065.1,572911,Venusia cambrica,2023-05-13,Chromosome,latest,na,haploid,Full,ilVenCamb1.1,current,470440638,470430238,44,96
+GCA_951394105.1,572911,Venusia cambrica,2023-05-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilVenCamb1.1 alternate haplotype,current,461933552,461933552,3921,3921
+GCA_965178115.1,624169,Euthrix potatoria,2025-03-03,Chromosome,latest,na,haploid,Full,ilEutPota3.hap1.1,current,487857501,487847901,68,152
+GCA_965178355.1,624169,Euthrix potatoria,2025-03-04,Scaffold,latest,na,haploid,Full,ilEutPota3.hap2.1,current,466064757,466055057,42,125
+GCA_905220465.1,644661,Deilephila porcellus,2021-02-14,Contig,latest,na,alternate-pseudohaplotype,Full,ilDeiPorc1.1 alternate haplotype,current,398986216,398986216,347,347
+GCA_905220455.1,644661,Deilephila porcellus,2021-02-16,Chromosome,replaced,2022-02-02,haploid,Full,ilDeiPorc1.1,historical,402056583,402054983,30,35
+GCA_905220455.2,644661,Deilephila porcellus,2022-02-02,Chromosome,latest,na,haploid,Full,ilDeiPorc1.2,current,402056583,402054983,30,35
+GCA_964197755.1,685373,Macaria brunneata,2024-07-05,Scaffold,latest,na,haploid,Full,ilMacBrun1.hap2.1,current,364469264,364407464,114,423
+GCA_964197775.1,685373,Macaria brunneata,2024-07-06,Chromosome,latest,na,haploid,Full,ilMacBrun1.hap1.1,current,363291535,363234135,156,443
+GCA_976986395.1,685396,Xanthorhoe decoloraria,2025-10-14,Chromosome,latest,na,haploid,Full,ilXanDeco1.hap1.1,current,322950671,322947671,37,54
+GCA_976986355.1,685396,Xanthorhoe decoloraria,2025-10-26,Scaffold,latest,na,haploid,Full,ilXanDeco1.hap2.1,current,323837406,323834906,36,49
+GCA_964340605.1,685404,Carsia sororiata,2024-11-18,Scaffold,latest,na,haploid,Full,ilCarSoro1.hap2.1,current,315601774,315579374,65,177
+GCA_964340635.1,685404,Carsia sororiata,2024-11-18,Chromosome,latest,na,haploid,Full,ilCarSoro1.hap1.1,current,317734248,317710648,117,235
+GCA_965636965.1,688406,Graphiphora augur,2025-07-09,Scaffold,latest,na,haploid,Full,ilGraAugu1.hap2.1,current,537655494,537650094,44,86
+GCA_965637095.1,688406,Graphiphora augur,2025-07-09,Chromosome,latest,na,haploid,Full,ilGraAugu1.hap1.1,current,536490578,536485878,61,93
+GCA_948248055.1,688415,Leucoma salicis,2023-01-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilLeuSali1.1 alternate haplotype,current,574873697,574873697,832,832
+GCA_948253155.1,688415,Leucoma salicis,2023-01-18,Chromosome,latest,na,haploid,Full,ilLeuSali1.1,current,733208700,733189300,49,146
+GCA_927399385.1,688445,Macaria notata,2022-01-21,Contig,latest,na,alternate-pseudohaplotype,Full,ilMacNota1.1 alternate haplotype,current,364983189,364983189,211,211
+GCA_927399415.1,688445,Macaria notata,2022-02-03,Chromosome,latest,na,haploid,Full,ilMacNota1.1,current,393772068,393771668,31,33
+GCA_963891125.1,688490,Plagodis pulveraria,2023-12-17,Contig,latest,na,alternate-pseudohaplotype,Full,ilPlaPulv1.1 alternate haplotype,current,873551457,873551457,1658,1658
+GCA_963890685.1,688490,Plagodis pulveraria,2023-12-18,Chromosome,latest,na,haploid,Full,ilPlaPulv1.1,current,931729964,931709764,47,148
+GCA_905220425.1,689058,Amphipyra tragopoginis,2021-02-14,Contig,latest,na,alternate-pseudohaplotype,Full,ilAmpTrag2.1 alternate haplotype,current,806994927,806994927,238,238
+GCA_905220435.1,689058,Amphipyra tragopoginis,2021-02-16,Chromosome,latest,na,haploid,Full,ilAmpTrag2.1,current,805653278,805646678,32,54
+GCA_945859715.1,689061,Apamea sordens,2022-07-22,Chromosome,latest,na,haploid,Full,ilApaSord1.1,current,614313245,614312445,31,35
+GCA_945859755.1,689061,Apamea sordens,2022-09-13,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilApaSord1.1 alternate haplotype,current,613307171,613307154,189,190
+GCA_977072205.1,689062,Apamea unanimis,2025-12-05,Chromosome,latest,na,haploid,Full,ilApaUnan1.hap1.1,current,601283410,601273910,61,114
+GCA_977072285.1,689062,Apamea unanimis,2025-12-05,Scaffold,latest,na,haploid,Full,ilApaUnan1.hap2.1,current,542948978,542948378,104,110
+GCA_964194115.1,689108,Thera juniperata,2024-06-28,Chromosome,latest,na,haploid,Full,ilTheJuni1.1,current,357521540,357496740,46,170
+GCA_964264265.1,689108,Thera juniperata,2024-09-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilTheJuni1.1 alternate haplotype,current,364392730,364339330,361,628
+GCA_964273725.1,691601,Rheumaptera hastata,2024-10-04,Scaffold,latest,na,haploid,Full,ilRheHast1.hap2.1,current,588772370,588746770,68,196
+GCA_964273775.1,691601,Rheumaptera hastata,2024-10-05,Chromosome,latest,na,haploid,Full,ilRheHast1.hap1.1,current,589773945,589745545,58,200
+GCA_948150665.1,706635,Conistra vaccinii,2023-01-18,Chromosome,latest,na,haploid,Full,ilConVacc3.1,current,720835524,720824324,42,98
+GCA_948150745.1,706635,Conistra vaccinii,2023-01-18,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilConVacc3.1 alternate haplotype,current,724448452,724448252,858,859
+GCA_907165225.1,721137,Habrosyne pyritoides,2021-05-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilHabPyri1.1 alternate haplotype,current,398325470,398325470,3319,3319
+GCA_907165245.1,721137,Habrosyne pyritoides,2021-05-17,Chromosome,latest,na,haploid,Full,ilHabPyri1.1,current,400553399,400551299,31,37
+GCA_951361115.1,721156,Ochropacha duplaris,2023-05-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilOchDupl1.1 alternate haplotype,current,343874145,343874145,332,332
+GCA_951361185.1,721156,Ochropacha duplaris,2023-05-13,Chromosome,latest,na,haploid,Full,ilOchDupl1.1,current,354733922,354726922,56,91
+GCA_964059455.1,721158,Sabra harpagula,2024-05-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilSabHarp2.1 alternate haplotype,current,284040711,283872711,817,1657
+GCA_964059465.1,721158,Sabra harpagula,2024-06-05,Chromosome,latest,na,haploid,Full,ilSabHarp2.1,current,377239391,377223191,34,115
+GCA_977018955.1,721161,Tethea or,2025-11-07,Chromosome,latest,na,haploid,Full,ilTetOrxx2.1,current,449617983,449617883,34,35
+GCA_977018945.1,721161,Tethea or,2025-11-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilTetOrxx2.1 alternate haplotype,current,454301585,454277985,364,562
+GCA_905147775.1,721163,Thyatira batis,2021-01-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilThyBati1.1 alternate haplotype,current,313021370,313021370,240,240
+GCA_905147785.1,721163,Thyatira batis,2021-01-28,Chromosome,replaced,2023-11-08,haploid,Full,ilThyBati1.1,historical,314783516,314768916,51,99
+GCA_905147785.2,721163,Thyatira batis,2023-09-26,Chromosome,latest,na,haploid,Full,ilThyBati1.2,current,314783116,314768916,51,98
+GCA_929442715.1,721165,Watsonalla binaria,2022-02-09,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilWatBina1.1 alternate haplotype,current,307519700,307519663,577,578
+GCA_929442735.1,721165,Watsonalla binaria,2022-02-09,Chromosome,latest,na,haploid,Full,ilWatBina1.1,current,333047658,333046218,36,44
+GCA_964035515.1,721166,Watsonalla cultraria,2024-04-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilWatCult2.1 alternate haplotype,current,324091416,324091416,4329,4329
+GCA_964035505.1,721166,Watsonalla cultraria,2024-04-29,Chromosome,latest,na,haploid,Full,ilWatCult2.1,current,319382117,319370917,36,92
+GCA_951216625.1,721173,Tetheella fluctuosa,2023-05-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilTetFluc1.1 alternate haplotype,current,318685455,318685455,1063,1063
+GCA_951216915.1,721173,Tetheella fluctuosa,2023-05-11,Chromosome,latest,na,haploid,Full,ilTetFluc1.1,current,369133032,369126032,39,74
+GCA_965282385.1,721895,Plusia putnami,2025-05-18,Chromosome,latest,na,haploid,Full,ilPluPutn1.hap1.1,current,422657653,422517073,535,1824
+GCA_965282475.1,721895,Plusia putnami,2025-05-18,Chromosome,latest,na,haploid,Full,ilPluPutn1.hap2.1,current,422858360,422721034,486,1799
+GCA_964276405.1,722655,Aethalura punctulata,2024-10-25,Scaffold,latest,na,haploid,Full,ilAetPunc1.hap2.1,current,643144855,642923255,161,1269
+GCA_964276425.1,722655,Aethalura punctulata,2024-10-28,Chromosome,latest,na,haploid,Full,ilAetPunc1.hap1.1,current,645421480,645190680,322,1476
+GCA_965612255.1,722656,Angerona prunaria,2025-07-08,Chromosome,latest,na,haploid,Full,ilAngPrun1.hap2.1,current,343509455,343508655,64,70
+GCA_965612305.1,722656,Angerona prunaria,2025-07-08,Chromosome,latest,na,haploid,Full,ilAngPrun1.hap1.1,current,348594942,348592242,36,52
+GCA_947581315.1,722657,Apocheima hispidaria,2022-12-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilApoHisp1.1 alternate haplotype,current,413871417,413871417,558,558
+GCA_947579745.1,722657,Apocheima hispidaria,2022-12-18,Chromosome,latest,na,haploid,Full,ilApoHisp1.1,current,419690830,419678630,36,97
+GCA_954871355.1,722659,Cabera pusaria,2023-07-14,Chromosome,latest,na,haploid,Full,ilCabPusa1.1,current,794278471,794254071,55,177
+GCA_954871345.1,722659,Cabera pusaria,2023-07-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilCabPusa1.1 alternate haplotype,current,800551473,800551473,1767,1767
+GCA_964656105.1,722667,Paradarisa consonaria,2025-01-02,Chromosome,latest,na,haploid,Full,ilParCons1.hap2.1,current,465934913,465906913,63,203
+GCA_964656215.1,722667,Paradarisa consonaria,2025-01-02,Chromosome,latest,na,haploid,Full,ilParCons1.hap1.1,current,513132447,513091847,75,278
+GCA_964235205.1,722671,Chiasmia clathrata,2024-08-29,Scaffold,latest,na,haploid,Full,ilChiClat1.hap2.1,current,333747627,333474027,602,1970
+GCA_964234795.1,722671,Chiasmia clathrata,2024-08-31,Chromosome,latest,na,haploid,Full,ilChiClat1.hap1.1,current,334860271,334587071,802,2168
+GCA_905147295.1,722673,Hylaea fasciaria,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilHylFasc1.1 alternate haplotype,current,256092023,256091969,785,787
+GCA_905147375.1,722673,Hylaea fasciaria,2021-01-28,Chromosome,latest,na,haploid,Full,ilHylFasc1.1,current,327919484,327916084,33,44
+GCA_914767725.1,748215,Sesia apiformis,2021-09-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilSesApif2.1 alternate haplotype,current,480778889,480778889,3981,3981
+GCA_914767545.1,748215,Sesia apiformis,2021-09-16,Chromosome,latest,na,haploid,Full,ilSesApif2.1,current,546793346,546787146,35,54
+GCA_965233995.1,753146,Acronicta rumicis,2025-04-04,Scaffold,latest,na,haploid,Full,ilAcrRumi2.hap2.1,current,528046067,528022267,393,512
+GCA_965234005.1,753146,Acronicta rumicis,2025-04-06,Chromosome,latest,na,haploid,Full,ilAcrRumi2.hap1.1,current,582862073,582858073,53,73
+GCA_976954785.1,753147,Adscita statices,2025-10-08,Chromosome,latest,na,haploid,Full,ilAdsStat1.hap1.1,current,686913448,686905648,47,96
+GCA_976954775.1,753147,Adscita statices,2025-10-27,Scaffold,latest,na,haploid,Full,ilAdsStat1.hap2.1,current,658802172,658796572,62,98
+GCA_949629185.1,753153,Apamea crenata,2023-03-16,Chromosome,latest,na,haploid,Full,ilApaCren1.1,current,580431227,580418427,44,108
+GCA_949629175.1,753153,Apamea crenata,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilApaCren1.1 alternate haplotype,current,531527338,531527338,340,340
+GCA_977014735.1,753172,Deltote uncula,2025-11-07,Chromosome,latest,na,haploid,Full,ilDelUncu1.hap1.1,current,627462754,627451554,59,126
+GCA_977014645.1,753172,Deltote uncula,2025-11-08,Scaffold,latest,na,haploid,Full,ilDelUncu1.hap2.1,current,534127906,534125506,58,78
+GCA_964341335.1,753175,Earias clorana,2024-11-27,Chromosome,latest,na,haploid,Full,ilEarClor1.hap1.1,current,385833847,385819447,52,124
+GCA_964341345.1,753175,Earias clorana,2024-11-27,Scaffold,latest,na,haploid,Full,ilEarClor1.hap2.1,current,346655295,346638695,76,159
+GCA_905147285.1,753189,Hypena proboscidalis,2021-01-28,Chromosome,latest,na,haploid,Full,ilHypProb1.1,current,636770889,636767097,55,85
+GCA_905147305.1,753189,Hypena proboscidalis,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilHypProb1.1 alternate haplotype,current,598700299,598700133,499,507
+GCA_905163415.1,753202,Noctua fimbriata,2021-01-28,Chromosome,latest,na,haploid,Full,ilNocFimb1.1,current,573940004,573882073,51,266
+GCA_905163425.1,753202,Noctua fimbriata,2021-01-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilNocFimb1.1 alternate haplotype,current,530592961,530592961,1263,1263
+GCA_905147325.1,753204,Notodonta dromedarius,2021-01-28,Chromosome,latest,na,haploid,Full,ilNotDrom1.1,current,341975702,341970815,145,167
+GCA_905147855.1,753204,Notodonta dromedarius,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilNotDrom1.1 alternate haplotype,current,339672555,339672436,308,315
+GCA_905147805.1,753216,Phalera bucephala,2021-01-28,Scaffold,replaced,2021-08-18,alternate-pseudohaplotype,Full,ilPhaBuce1.1 alternate haplotype,historical,858026449,858026381,2586,2590
+GCA_905147815.1,753216,Phalera bucephala,2021-01-28,Chromosome,replaced,2021-08-18,haploid,Full,ilPhaBuce1.1,historical,933134469,933080088,117,297
+GCA_905147805.2,753216,Phalera bucephala,2021-08-16,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPhaBuce1.2 alternate haplotype,current,858026449,858026381,2586,2590
+GCA_905147815.2,753216,Phalera bucephala,2021-08-16,Chromosome,latest,na,haploid,Full,ilPhaBuce1.2,current,933132188,933080077,116,295
+GCA_963891745.1,753223,Pyrrhia umbra,2023-12-17,Contig,latest,na,alternate-pseudohaplotype,Full,ilPyrUmbr1.1 alternate haplotype,current,390296084,390296084,204,204
+GCA_963891755.1,753223,Pyrrhia umbra,2023-12-18,Chromosome,latest,na,haploid,Full,ilPyrUmbr1.1,current,433580075,433574475,32,60
+GCA_965117145.1,753357,Larentia clavaria,2025-01-25,Scaffold,latest,na,haploid,Full,ilLarClav1.hap2.1,current,376658309,376650409,33,91
+GCA_965117235.1,753357,Larentia clavaria,2025-01-25,Chromosome,latest,na,haploid,Full,ilLarClav1.hap1.1,current,376488010,376480410,42,98
+GCA_964277415.1,753407,Phragmataecia castaneae,2024-10-25,Scaffold,latest,na,haploid,Full,ilPhrCast1.hap2.1,current,591654070,591619670,56,228
+GCA_964277475.1,753407,Phragmataecia castaneae,2024-10-28,Chromosome,latest,na,haploid,Full,ilPhrCast1.hap1.1,current,590719550,590689150,65,217
+GCA_947095525.1,753441,Trisateles emortualis,2022-10-21,Chromosome,latest,na,haploid,Full,ilTriEmor1.1,current,565499321,565495121,32,53
+GCA_947095545.1,753441,Trisateles emortualis,2022-10-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilTriEmor1.1 alternate haplotype,current,562883226,562883226,451,451
+GCA_947623295.1,753485,Achlya flavicornis,2022-12-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilAchFlav2.1 alternate haplotype,current,379943634,379943634,548,548
+GCA_947623365.1,753485,Achlya flavicornis,2022-12-19,Chromosome,latest,na,haploid,Full,ilAchFlav2.1,current,444558171,444551971,32,63
+GCA_964340535.1,873508,Eupithecia linariata,2024-11-18,Scaffold,latest,na,haploid,Full,ilEupLina1.hap2.1,current,364019420,364008420,53,108
+GCA_964340575.1,873508,Eupithecia linariata,2024-11-18,Chromosome,latest,na,haploid,Full,ilEupLina1.hap1.1,current,364443040,364429840,66,132
+GCA_963924475.1,873512,Philereme transversata,2024-01-25,Contig,latest,na,alternate-pseudohaplotype,Full,ilPhiTran2.1 alternate haplotype,current,574794680,574794680,756,756
+GCA_963924445.1,873512,Philereme transversata,2024-01-26,Chromosome,latest,na,haploid,Full,ilPhiTran2.1,current,591752649,591739049,57,125
+GCA_951640565.1,875879,Petrophora chlorosata,2023-05-18,Chromosome,latest,na,haploid,Full,ilPetChlo1.1,current,511997224,511978624,43,136
+GCA_951640575.1,875879,Petrophora chlorosata,2023-05-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilPetChlo1.1 alternate haplotype,current,467759758,467759758,1207,1207
+GCA_965234035.1,875882,Odontopera bidentata,2025-04-04,Scaffold,latest,na,haploid,Full,ilOdoBide1.hap2.1,current,498072748,498024480,282,523
+GCA_965234205.1,875882,Odontopera bidentata,2025-04-06,Chromosome,latest,na,haploid,Full,ilOdoBide1.hap1.1,current,494531652,494473184,334,626
+GCA_905147725.1,875884,Phlogophora meticulosa,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPhlMeti2.1 alternate haplotype,current,507279698,507279681,172,173
+GCA_905147745.1,875884,Phlogophora meticulosa,2021-01-28,Chromosome,replaced,2022-05-05,haploid,Full,ilPhlMeti2.1,historical,538644470,538640639,46,60
+GCA_905147745.2,875884,Phlogophora meticulosa,2022-05-03,Chromosome,latest,na,haploid,Full,ilPhlMeti2.2,current,538644470,538640639,46,60
+GCA_911387735.1,875885,Apamea monoglypha,2021-07-21,Contig,replaced,2022-02-16,alternate-pseudohaplotype,Full,ilApaMono1.1 alternate haplotype,historical,575584218,575584218,527,527
+GCA_911387795.1,875885,Apamea monoglypha,2021-07-21,Chromosome,replaced,2022-02-16,haploid,Full,ilApaMono1.1,historical,576031854,576006554,47,121
+GCA_911387735.2,875885,Apamea monoglypha,2022-02-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilApaMono1.2 alternate haplotype,current,575443327,575443327,520,520
+GCA_911387795.2,875885,Apamea monoglypha,2022-02-13,Chromosome,latest,na,haploid,Full,ilApaMono1.2,current,575666810,575641510,33,107
+GCA_965111875.1,875886,Orthosia cerasi,2025-01-17,Chromosome,latest,na,haploid,Full,ilOrtCera1.1,current,1022210785,1022097985,55,619
+GCA_965111865.1,875886,Orthosia cerasi,2025-01-23,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilOrtCera1.1 alternate haplotype,current,1041410782,1041266543,463,1185
+GCA_949774945.1,875924,Hoplodrina ambigua,2023-04-07,Chromosome,latest,na,haploid,Full,ilHopAmbi1.1,current,438098600,438091400,34,70
+GCA_949774985.1,875924,Hoplodrina ambigua,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilHopAmbi1.1 alternate haplotype,current,385241838,385241838,265,265
+GCA_965615845.1,875926,Calliteara pudibunda,2025-07-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilCalPudi2.1 alternate haplotype,current,1648749631,1648749631,37602,37602
+GCA_965615895.1,875926,Calliteara pudibunda,2025-07-08,Chromosome,latest,na,haploid,Full,ilCalPudi2.1,current,1035546056,1035474856,110,466
+GCA_963855935.1,882792,Luperina nickerlii,2023-12-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilLupNick1.1 alternate haplotype,current,220694669,220694669,3605,3605
+GCA_963855955.1,882792,Luperina nickerlii,2023-12-15,Chromosome,latest,na,haploid,Full,ilLupNick1.1,current,661959672,661935246,49,172
+GCA_912999775.1,934813,Campaea margaritaria,2021-08-18,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilCamMarg1.1 alternate haplotype,current,330463930,330463894,341,342
+GCA_912999815.1,934813,Campaea margaritaria,2021-08-18,Chromosome,latest,na,haploid,Full,ilCamMarg1.1,current,335209595,335207895,31,38
+GCA_965285845.1,934820,Acasis viretata,2025-06-06,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAcaVire1.1 alternate haplotype,current,272456073,272437773,443,621
+GCA_965285885.1,934820,Acasis viretata,2025-06-07,Chromosome,latest,na,haploid,Full,ilAcaVire1.1,current,297682214,297681114,34,41
+GCA_949125355.1,934821,Agriopis leucophaearia,2023-03-10,Chromosome,latest,na,haploid,Full,ilAgrLeuc1.1,current,491314972,491303772,38,94
+GCA_949125385.1,934821,Agriopis leucophaearia,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrLeuc1.1 alternate haplotype,current,489922914,489922914,387,387
+GCA_947579405.1,934824,Anticlea derivata,2022-12-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilAntDeri1.1 alternate haplotype,current,267322319,267322319,196,196
+GCA_947579855.1,934824,Anticlea derivata,2022-12-18,Chromosome,latest,na,haploid,Full,ilAntDeri1.1,current,355803668,355796068,39,77
+GCA_964340555.1,934826,Cabera exanthemata,2024-11-18,Chromosome,latest,na,haploid,Full,ilCabExan1.hap1.1,current,525763328,525746728,95,178
+GCA_964340675.1,934826,Cabera exanthemata,2024-11-18,Scaffold,latest,na,haploid,Full,ilCabExan1.hap2.1,current,522268428,522251628,52,136
+GCA_932294275.1,934828,Chloroclysta siterata,2022-03-11,Chromosome,latest,na,haploid,Full,ilChlSite2.1,current,437871077,437870277,25,29
+GCA_932294285.1,934828,Chloroclysta siterata,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilChlSite2.1 alternate haplotype,current,435752968,435752968,172,172
+GCA_907269065.1,934829,Crocallis elinguaria,2021-05-19,Chromosome,latest,na,haploid,Full,ilCroElin1.1,current,430382504,430379504,24,36
+GCA_907269135.1,934829,Crocallis elinguaria,2021-05-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilCroElin1.1 alternate haplotype,current,404075388,404075388,282,282
+GCA_965112375.1,934830,Cyclophora linearia,2025-01-17,Chromosome,latest,na,haploid,Full,ilCycLine1.hap1.1,current,280217832,280209832,36,76
+GCA_965112355.1,934830,Cyclophora linearia,2025-01-23,Scaffold,latest,na,haploid,Full,ilCycLine1.hap2.1,current,284229923,284184723,238,464
+GCA_964204675.1,934834,Epione repandaria,2024-07-27,Chromosome,latest,na,haploid,Full,ilEpiRepa2.1,current,848246538,848229538,86,171
+GCA_964204735.1,934834,Epione repandaria,2024-07-27,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEpiRepa2.1 alternate haplotype,current,836885335,836788535,2319,2803
+GCA_951394275.1,934838,Epirrhoe tristata,2023-05-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilEpiTris1.1 alternate haplotype,current,302405589,302405589,285,285
+GCA_951394285.1,934838,Epirrhoe tristata,2023-06-15,Chromosome,latest,na,haploid,Full,ilEpiTris1.1,current,313804960,313796160,32,76
+GCA_918843925.1,934839,Eulithis prunata,2021-11-16,Chromosome,latest,na,haploid,Full,ilEulPrun1.1,current,263131874,263129674,30,35
+GCA_918843955.1,934839,Eulithis prunata,2021-11-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilEulPrun1.1 alternate haplotype,current,199319236,199319236,1575,1575
+GCA_943735975.1,934840,Eupithecia abbreviata,2022-06-10,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEupAbbr2.1 alternate haplotype,current,352871579,352871537,365,367
+GCA_943735965.1,934840,Eupithecia abbreviata,2022-06-24,Chromosome,latest,na,haploid,Full,ilEupAbbr2.1,current,383447363,383446363,69,74
+GCA_964503905.1,934841,Eupithecia absinthiata,2025-03-05,Chromosome,latest,na,haploid,Full,ilEupAbsi1.hap2.1,current,438661486,438645886,49,127
+GCA_964503985.1,934841,Eupithecia absinthiata,2025-03-05,Chromosome,latest,na,haploid,Full,ilEupAbsi1.hap1.1,current,513708529,513682529,73,203
+GCA_944547425.1,934844,Eupithecia centaureata,2022-07-13,Chromosome,latest,na,haploid,Full,ilEupCent1.1,current,465578106,465500906,161,547
+GCA_944548335.1,934844,Eupithecia centaureata,2022-07-13,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEupCent1.1 alternate haplotype,current,458027832,458027232,1602,1605
+GCA_947044415.1,934845,Eupithecia dodoneata,2022-10-07,Chromosome,latest,na,haploid,Full,ilEupDodo1.1,current,353641053,353639653,32,39
+GCA_947044255.1,934845,Eupithecia dodoneata,2022-10-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupDodo1.1 alternate haplotype,current,349610571,349610571,217,217
+GCA_947086475.1,934847,Eupithecia exiguata,2022-10-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupExig1.1 alternate haplotype,current,368896915,368896915,1461,1461
+GCA_947086465.1,934847,Eupithecia exiguata,2022-10-20,Chromosome,latest,na,haploid,Full,ilEupExig1.1,current,372871325,372854325,32,117
+GCA_964291855.1,934850,Eupithecia haworthiata,2024-10-25,Scaffold,latest,na,haploid,Full,ilEupHawo1.hap2.1,current,398939273,398709873,354,1501
+GCA_964291785.1,934850,Eupithecia haworthiata,2024-10-28,Chromosome,latest,na,haploid,Full,ilEupHawo1.hap1.1,current,451176536,450942136,807,1979
+GCA_963662085.1,934853,Eupithecia inturbata,2023-12-06,Chromosome,latest,na,haploid,Full,ilEupIntu1.1,current,427762174,427751574,35,88
+GCA_963662135.1,934853,Eupithecia inturbata,2023-12-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupIntu1.1 alternate haplotype,current,401395957,401395957,1975,1975
+GCA_977018845.1,934856,Eupithecia plumbeolata,2025-11-07,Chromosome,latest,na,haploid,Full,ilEupPlum1.hap1.1,current,536653361,536590461,48,365
+GCA_977019005.1,934856,Eupithecia plumbeolata,2025-11-08,Scaffold,latest,na,haploid,Full,ilEupPlum1.hap2.1,current,442303072,442299072,58,82
+GCA_955838965.1,934860,Eupithecia tripunctaria,2023-07-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupTrip1.1 alternate haplotype,current,451059761,451059761,511,511
+GCA_955876795.1,934860,Eupithecia tripunctaria,2023-07-15,Chromosome,latest,na,haploid,Full,ilEupTrip1.1,current,494813069,494805069,84,124
+GCA_946478135.1,934866,Eupithecia vulgata,2022-09-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupVulg1.1 alternate haplotype,current,454167592,454167592,306,306
+GCA_946478455.1,934866,Eupithecia vulgata,2022-09-13,Chromosome,latest,na,haploid,Full,ilEupVulg1.1,current,454682321,454679721,39,52
+GCA_951804935.1,934869,Horisme vitalbata,2023-06-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilHorVita1.1 alternate haplotype,current,503481389,503481389,1234,1234
+GCA_951804965.1,934869,Horisme vitalbata,2023-06-02,Chromosome,latest,na,haploid,Full,ilHorVita1.1,current,532755606,532740606,36,111
+GCA_964270535.1,934870,Hydriomena ruberata,2024-09-29,Chromosome,latest,na,haploid,Full,ilHydRube1.hap1.1,current,476181855,476162255,100,198
+GCA_964270565.1,934870,Hydriomena ruberata,2024-09-29,Scaffold,latest,na,haploid,Full,ilHydRube1.hap2.1,current,475914176,475895176,92,187
+GCA_964656515.1,934874,Jodis lactearia,2025-01-02,Chromosome,latest,na,haploid,Full,ilJodLact2.hap2.1,current,445627446,445612646,71,145
+GCA_964656555.1,934874,Jodis lactearia,2025-01-02,Chromosome,latest,na,haploid,Full,ilJodLact2.hap1.1,current,443325938,443313338,68,131
+GCA_947049285.1,934875,Ligdia adustata,2022-10-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilLigAdus1.1 alternate haplotype,current,375808107,375808107,1166,1166
+GCA_947049295.1,934875,Ligdia adustata,2022-10-09,Chromosome,latest,na,haploid,Full,ilLigAdus1.1,current,399710632,399707232,35,52
+GCA_932525835.1,934876,Lobophora halterata,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilLobHalt1.1 alternate haplotype,current,299234960,299234960,107,107
+GCA_932526365.1,934876,Lobophora halterata,2022-03-23,Chromosome,latest,na,haploid,Full,ilLobHalt1.1,current,314860569,314859769,34,38
+GCA_964199915.1,934877,Lomographa temerata,2024-07-19,Chromosome,latest,na,haploid,Full,ilLomTeme1.hap1.1,current,682884362,682859162,67,193
+GCA_964199935.1,934877,Lomographa temerata,2024-07-19,Scaffold,latest,na,haploid,Full,ilLomTeme1.hap2.1,current,684222198,684200998,71,177
+GCA_964662155.1,934878,Macaria alternata,2025-01-02,Chromosome,latest,na,haploid,Full,ilMacAlte1.hap2.1,current,420575777,420562877,39,135
+GCA_964662175.1,934878,Macaria alternata,2025-01-02,Chromosome,latest,na,haploid,Full,ilMacAlte1.hap1.1,current,419466911,419456211,51,139
+GCA_964023175.1,934879,Macaria liturata,2024-04-06,Scaffold,replaced,2024-09-07,alternate-pseudohaplotype,Full,ilMacLitu1.1 alternate haplotype,historical,418445167,418443367,7199,7208
+GCA_964023185.1,934879,Macaria liturata,2024-04-07,Chromosome,replaced,2024-09-07,haploid,Full,ilMacLitu1.1,historical,370302041,370034041,365,1705
+GCA_964023175.2,934879,Macaria liturata,2024-09-07,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilMacLitu1.2 alternate haplotype,current,418445167,418443367,7199,7208
+GCA_964023185.2,934879,Macaria liturata,2024-09-07,Chromosome,latest,na,haploid,Full,ilMacLitu1.2,current,370318431,370050631,367,1706
+GCA_931315605.1,934882,Opisthograptis luteolata,2022-02-26,Contig,replaced,2022-03-30,alternate-pseudohaplotype,Full,ilOpiLute1.1 alternate haplotype,historical,360421193,360421193,265,265
+GCA_931315375.1,934882,Opisthograptis luteolata,2022-02-28,Chromosome,replaced,2022-04-17,haploid,Full,ilOpiLute1.1,historical,365237264,365236264,42,47
+GCA_931315605.2,934882,Opisthograptis luteolata,2022-03-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilOpiLute1.2 alternate haplotype,current,359422075,359422075,241,241
+GCA_931315375.2,934882,Opisthograptis luteolata,2022-04-15,Chromosome,latest,na,haploid,Full,ilOpiLute1.2,current,363184807,363184007,33,37
+GCA_964502765.1,934884,Pachycnemia hippocastanaria,2025-03-05,Chromosome,latest,na,haploid,Full,ilPacHipp1.hap2.1,current,430198919,430185919,76,141
+GCA_964503185.1,934884,Pachycnemia hippocastanaria,2025-03-05,Chromosome,latest,na,haploid,Full,ilPacHipp1.hap1.1,current,486133515,486096115,65,252
+GCA_964276675.1,934885,Parectropis similaria,2024-10-25,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilParSimi1.1 alternate haplotype,current,531460578,531331178,497,1144
+GCA_964276655.1,934885,Parectropis similaria,2024-10-28,Chromosome,latest,na,haploid,Full,ilParSimi1.1,current,574792218,574778418,36,105
+GCA_918857605.1,934888,Philereme vetulata,2021-11-18,Chromosome,replaced,2022-10-26,haploid,Full,ilPhiVetu1.1,historical,771064230,771016630,78,213
+GCA_918811585.1,934888,Philereme vetulata,2021-11-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilPhiVetu1.1 alternate haplotype,current,664315961,664315961,1737,1737
+GCA_918857605.2,934888,Philereme vetulata,2022-10-25,Chromosome,latest,na,haploid,Full,ilPhiVetu1.2,current,771064230,771016630,78,213
+GCA_963854805.1,934889,Plagodis dolabraria,2023-12-15,Chromosome,latest,na,haploid,Full,ilPlaDola2.1,current,939073942,939057708,59,141
+GCA_963854775.1,934889,Plagodis dolabraria,2023-12-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilPlaDola2.1 alternate haplotype,current,928478139,928478139,1963,1963
+GCA_917880725.1,934894,Selenia dentaria,2021-11-18,Chromosome,latest,na,haploid,Full,ilSelDent1.1,current,1030756840,1030728840,67,159
+GCA_917880765.1,934894,Selenia dentaria,2021-11-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilSelDent1.1 alternate haplotype,current,1016154750,1016154750,1250,1250
+GCA_947581545.1,934896,Thera obeliscata,2022-12-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilTheObel3.1 alternate haplotype,current,392991261,392991261,408,408
+GCA_947578465.1,934896,Thera obeliscata,2022-12-18,Chromosome,latest,na,haploid,Full,ilTheObel3.1,current,404683897,404670297,45,113
+GCA_964188185.1,934903,Xanthorhoe montanata,2024-06-19,Scaffold,latest,na,haploid,Full,ilXanMont2.hap2.1,current,323532574,323522774,92,141
+GCA_964187945.1,934903,Xanthorhoe montanata,2024-06-21,Chromosome,latest,na,haploid,Full,ilXanMont2.hap1.1,current,381093872,381054672,106,302
+GCA_947086435.1,934904,Xanthorhoe spadicearia,2022-10-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilXanSpad1.1 alternate haplotype,current,259778591,259778591,169,169
+GCA_947086425.1,934904,Xanthorhoe spadicearia,2022-10-20,Chromosome,latest,na,haploid,Full,ilXanSpad1.1,current,276674840,276671240,32,50
+GCA_934044485.1,934915,Apeira syringaria,2022-03-27,Chromosome,latest,na,haploid,Full,ilApeSyri1.1,current,544428085,544428085,51,51
+GCA_934045895.1,934915,Apeira syringaria,2022-03-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilApeSyri1.1 alternate haplotype,current,474552682,474552682,718,718
+GCA_921293035.1,934917,Aplocera efformata,2021-12-05,Contig,latest,na,alternate-pseudohaplotype,Full,ilAplEffo1.1 alternate haplotype,current,250785568,250785568,303,303
+GCA_921293045.1,934917,Aplocera efformata,2021-12-05,Chromosome,latest,na,haploid,Full,ilAplEffo1.1,current,349483148,349482348,51,55
+GCA_964341365.1,934923,Catarhoe cuculata,2024-11-27,Chromosome,latest,na,haploid,Full,ilCatCucu1.hap1.1,current,297559853,297553053,80,114
+GCA_964341385.1,934923,Catarhoe cuculata,2024-11-27,Scaffold,latest,na,haploid,Full,ilCatCucu1.hap2.1,current,297168724,297161924,67,101
+GCA_947359375.1,934925,Chesias legatella,2022-11-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilCheLega1.1 alternate haplotype,current,233185576,233185576,793,793
+GCA_947359385.1,934925,Chesias legatella,2022-12-03,Chromosome,latest,na,haploid,Full,ilCheLega1.1,current,310258074,310249274,35,79
+GCA_964340525.1,934927,Cidaria fulvata,2024-11-18,Chromosome,latest,na,haploid,Full,ilCidFulv1.hap1.1,current,503966230,503946830,132,229
+GCA_964340715.1,934927,Cidaria fulvata,2024-11-18,Scaffold,latest,na,haploid,Full,ilCidFulv1.hap2.1,current,501607332,501586532,89,193
+GCA_951394385.1,934931,Colostygia pectinataria,2023-05-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilColPect1.1 alternate haplotype,current,350834265,350834265,522,522
+GCA_951394395.1,934931,Colostygia pectinataria,2023-06-15,Chromosome,latest,na,haploid,Full,ilColPect1.1,current,351557570,351555570,36,46
+GCA_963675405.1,934934,Cosmorhoe ocellata,2023-12-06,Chromosome,latest,na,haploid,Full,ilCosOcel1.1,current,327726721,327719521,63,99
+GCA_963675265.1,934934,Cosmorhoe ocellata,2023-12-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilCosOcel1.1 alternate haplotype,current,302486093,302486093,353,353
+GCA_947095575.1,934936,Electrophaes corylata,2022-10-21,Chromosome,latest,na,haploid,Full,ilEleCory1.1,current,347537795,347532395,34,61
+GCA_947095555.1,934936,Electrophaes corylata,2022-10-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilEleCory1.1 alternate haplotype,current,333724589,333724589,253,253
+GCA_929108375.1,934940,Gymnoscelis rufifasciata,2022-02-09,Chromosome,latest,na,haploid,Full,ilGymRufi1.1,current,461994518,461990518,51,62
+GCA_929108405.1,934940,Gymnoscelis rufifasciata,2022-02-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilGymRufi1.1 alternate haplotype,current,428788595,428788595,324,324
+GCA_947059775.1,934942,Hemistola chrysoprasaria,2022-10-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilHemChry1.1 alternate haplotype,current,404997282,404997282,1663,1663
+GCA_947063395.1,934942,Hemistola chrysoprasaria,2022-10-16,Chromosome,latest,na,haploid,Full,ilHemChry1.1,current,438237544,438227544,31,81
+GCA_948098915.1,934945,Lampropteryx suffumata,2023-01-09,Chromosome,latest,na,haploid,Full,ilLamSuff1.1,current,581638658,581624658,51,121
+GCA_948098925.1,934945,Lampropteryx suffumata,2023-01-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilLamSuff1.1 alternate haplotype,current,565487688,565487688,921,921
+GCA_965152645.1,934947,Melanthia procellata,2025-02-19,Chromosome,latest,na,haploid,Full,ilMelProc2.hap1.1,current,255514759,255501259,36,116
+GCA_965152655.1,934947,Melanthia procellata,2025-02-19,Scaffold,latest,na,haploid,Full,ilMelProc2.hap2.1,current,224209222,224201922,39,90
+GCA_965140215.1,934953,Odezia atrata,2025-02-13,Scaffold,latest,na,haploid,Full,ilOdeAtra1.hap2.1,current,399757412,399747112,211,310
+GCA_965140225.1,934953,Odezia atrata,2025-02-13,Chromosome,latest,na,haploid,Full,ilOdeAtra1.hap1.1,current,471410501,471358901,107,414
+GCA_963576495.1,934957,Plemyria rubiginata,2023-11-03,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPleRubi1.1 alternate haplotype,current,341373152,341373118,1308,1310
+GCA_963576535.1,934957,Plemyria rubiginata,2023-11-03,Chromosome,latest,na,haploid,Full,ilPleRubi1.1,current,356216941,356212541,45,67
+GCA_965247275.1,934961,Triphosa dubitata,2025-04-18,Chromosome,latest,na,haploid,Full,ilTriDubi1.hap1.1,current,449010583,449000383,62,119
+GCA_965247765.1,934961,Triphosa dubitata,2025-04-18,Chromosome,latest,na,haploid,Full,ilTriDubi1.hap2.1,current,418774945,418770145,87,121
+GCA_944738845.1,938167,Euclidia mi,2022-07-13,Contig,replaced,2022-10-09,alternate-pseudohaplotype,Full,ilEucMixx1.1 alternate haplotype,historical,2287904394,2287904394,2156,2156
+GCA_944739405.1,938167,Euclidia mi,2022-07-13,Chromosome,replaced,2022-12-05,haploid,Full,ilEucMixx1.1,historical,2285314063,2284931063,205,2120
+GCA_944738845.2,938167,Euclidia mi,2022-10-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEucMixx1.2 alternate haplotype,current,2356810954,2356809154,2105,2114
+GCA_944739405.2,938167,Euclidia mi,2022-10-08,Chromosome,latest,na,haploid,Full,ilEucMixx1.2,current,2320373592,2320067192,302,1834
+GCA_905340225.1,938171,Abrostola tripartita,2021-03-25,Chromosome,latest,na,haploid,Full,ilAbrTrip1.1,current,381042155,381041855,32,34
+GCA_905340255.1,938171,Abrostola tripartita,2021-03-25,Contig,latest,na,alternate-pseudohaplotype,Full,ilAbrTrip1.1 alternate haplotype,current,377898841,377898841,276,276
+GCA_949752705.1,938182,Callimorpha dominula,2023-04-03,Chromosome,latest,na,haploid,Full,ilCalDomi2.1,current,658124648,658107448,32,118
+GCA_949752685.1,938182,Callimorpha dominula,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilCalDomi2.1 alternate haplotype,current,590492185,590492185,1856,1856
+GCA_964261375.1,938192,Hoplodrina octogenaria,2024-09-07,Chromosome,latest,na,haploid,Full,ilHopOcto1.1,current,476651163,476649163,33,43
+GCA_964261365.1,938192,Hoplodrina octogenaria,2024-09-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilHopOcto1.1 alternate haplotype,current,485590707,485574107,277,360
+GCA_963082825.1,938205,Parascotia fuliginaria,2023-08-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilParFuli1.1 alternate haplotype,current,473604183,473604183,640,640
+GCA_963082885.1,938205,Parascotia fuliginaria,2023-08-09,Chromosome,latest,na,haploid,Full,ilParFuli1.1,current,541559432,541550432,51,96
+GCA_965196595.1,938207,Phytometra viridaria,2025-03-09,Scaffold,latest,na,haploid,Full,ilPhyViri1.hap2.1,current,361847717,361842917,74,119
+GCA_965196775.1,938207,Phytometra viridaria,2025-03-10,Chromosome,latest,na,haploid,Full,ilPhyViri1.hap1.1,current,364606011,364601911,154,191
+GCA_905163465.1,938226,Craniophora ligustri,2021-01-27,Chromosome,latest,na,haploid,Full,ilCraLigu1.1,current,437978302,437960502,32,94
+GCA_905163585.1,938226,Craniophora ligustri,2021-01-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilCraLigu1.1 alternate haplotype,current,399761949,399761949,1204,1204
+GCA_905147015.1,938238,Laspeyria flexula,2021-01-28,Chromosome,latest,na,haploid,Full,ilLasFlex1.1,current,450881683,450878184,37,56
+GCA_905147035.1,938238,Laspeyria flexula,2021-01-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilLasFlex1.1 alternate haplotype,current,442945434,442945417,1213,1214
+GCA_965115895.1,938246,Panemeria tenebrata,2025-01-24,Chromosome,replaced,2026-02-04,haploid,Full,ilPanTene1.hap2.1,historical,846513417,846497017,103,254
+GCA_965115935.1,938246,Panemeria tenebrata,2025-01-24,Chromosome,suppressed,2026-02-04,haploid,Full,ilPanTene1.hap1.1,historical,956789381,956751381,74,344
+GCA_965199025.1,942218,Aplocera plagiata,2025-03-13,Chromosome,latest,na,haploid,Full,ilAplPlag1.hap1.1,current,327953490,327948590,35,76
+GCA_965199315.1,942218,Aplocera plagiata,2025-03-13,Scaffold,latest,na,haploid,Full,ilAplPlag1.hap2.1,current,309012253,309008353,54,90
+GCA_965112785.1,980960,Cerapteryx graminis,2025-01-24,Chromosome,latest,na,haploid,Full,ilCerGram1.hap1.1,current,1023388902,1022578302,1405,5458
+GCA_965112855.1,980960,Cerapteryx graminis,2025-01-24,Scaffold,latest,na,haploid,Full,ilCerGram1.hap2.1,current,1029197628,1028377228,1220,5322
+GCA_965153265.1,986958,Comibaena bajularia,2025-02-21,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilComBaju2.1 alternate haplotype,current,388442354,388309854,1634,2944
+GCA_965153335.1,986958,Comibaena bajularia,2025-02-26,Chromosome,latest,na,haploid,Full,ilComBaju2.1,current,369732892,369727092,49,94
+GCA_963931905.1,986980,Eupithecia pulchellata,2024-02-02,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEupPulc1.1 alternate haplotype,current,360029365,360029165,3988,3989
+GCA_963931895.1,986980,Eupithecia pulchellata,2024-02-06,Chromosome,latest,na,haploid,Full,ilEupPulc1.1,current,385423043,385168043,473,1748
+GCA_949316285.1,986984,Eupithecia subumbrata,2023-03-10,Chromosome,latest,na,haploid,Full,ilEupSubu1.1,current,496186513,496179313,33,69
+GCA_949316275.1,986984,Eupithecia subumbrata,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupSubu1.1 alternate haplotype,current,470803193,470803193,546,546
+GCA_964341595.1,986989,Horisme tersata,2024-11-27,Scaffold,latest,na,haploid,Full,ilHorTers1.hap2.1,current,558959779,558925579,123,294
+GCA_964341575.1,986989,Horisme tersata,2024-11-29,Chromosome,latest,na,haploid,Full,ilHorTers1.hap1.1,current,558116421,558079821,60,243
+GCA_949320045.1,987009,Scotopteryx bipunctaria,2023-03-10,Chromosome,latest,na,haploid,Full,ilScoBipu1.1,current,326449338,326443338,45,75
+GCA_949319305.1,987009,Scotopteryx bipunctaria,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilScoBipu1.1 alternate haplotype,current,302611939,302611939,985,985
+GCA_939531245.1,987013,Thera britannica,2022-05-03,Contig,replaced,2022-09-28,alternate-pseudohaplotype,Full,ilTheBrit1.1 alternate haplotype,historical,348299874,348299874,1928,1928
+GCA_939531255.1,987013,Thera britannica,2022-05-03,Chromosome,replaced,2022-12-05,haploid,Full,ilTheBrit1.1,historical,379759674,379740674,29,124
+GCA_939531245.2,987013,Thera britannica,2022-09-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilTheBrit1.2 alternate haplotype,current,352433871,352433871,2160,2160
+GCA_939531255.2,987013,Thera britannica,2022-09-22,Chromosome,latest,na,haploid,Full,ilTheBrit1.2,current,380622102,380603702,47,139
+GCA_964204925.1,987030,Pterapherapteryx sexalata,2024-07-27,Scaffold,latest,na,haploid,Full,ilPteSexa1.hap2.1,current,306724435,306618635,575,1104
+GCA_964204945.1,987030,Pterapherapteryx sexalata,2024-07-27,Chromosome,latest,na,haploid,Full,ilPteSexa1.hap1.1,current,289117120,288993920,272,888
+GCA_950023035.1,987425,Eurois occulta,2023-04-29,Contig,latest,na,alternate-pseudohaplotype,Full,ilEurOccu1.1 alternate haplotype,current,594903609,594903609,531,531
+GCA_950022335.1,987425,Eurois occulta,2023-05-01,Chromosome,latest,na,haploid,Full,ilEurOccu1.1,current,603349054,603337454,35,93
+GCA_916617455.1,987431,Xestia c-nigrum,2021-09-30,Contig,latest,na,alternate-pseudohaplotype,Full,ilXesCnig1.1 alternate haplotype,current,751976263,751976263,301,301
+GCA_916618015.1,987431,Xestia c-nigrum,2021-10-01,Chromosome,latest,na,haploid,Full,ilXesCnig1.1,current,760303607,760297507,43,60
+GCA_947568845.1,987436,Sphinx pinastri,2022-12-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilSphPina1.1 alternate haplotype,current,397349437,397349437,981,981
+GCA_947568825.1,987436,Sphinx pinastri,2022-12-16,Chromosome,latest,na,haploid,Full,ilSphPina1.1,current,509223309,509221709,43,51
+GCA_945859575.1,987440,Herminia tarsipennalis,2022-09-13,Chromosome,replaced,2023-02-15,haploid,Full,ilHerTari1.1,historical,789933095,789923895,40,86
+GCA_945859615.1,987440,Herminia tarsipennalis,2022-09-13,Contig,replaced,2022-12-05,haploid,Full,ilHerTari1.1 alternate haplotype,historical,780677862,780677862,1652,1652
+GCA_945859575.2,987440,Herminia tarsipennalis,2022-09-23,Chromosome,latest,na,haploid,Full,ilHerTari1.2,current,788433107,788423307,51,100
+GCA_945859615.2,987440,Herminia tarsipennalis,2022-09-23,Contig,latest,na,alternate-pseudohaplotype,Full,ilHerTari1.2 alternate haplotype,current,782601069,782601069,1805,1805
+GCA_948465475.1,987451,Thalpophila matura,2023-02-03,Chromosome,latest,na,haploid,Full,ilThaMatu1.1,current,520397874,520386074,626,685
+GCA_948466365.1,987451,Thalpophila matura,2023-02-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilThaMatu1.1 alternate haplotype,current,499205160,499205160,1351,1351
+GCA_976984565.1,987471,Dicallomera fascelina,2025-10-14,Chromosome,latest,na,haploid,Full,ilDicFasc1.hap1.1,current,857742702,857729702,42,150
+GCA_976984545.1,987471,Dicallomera fascelina,2025-10-27,Scaffold,latest,na,haploid,Full,ilDicFasc1.hap2.1,current,855759231,855747731,25,129
+GCA_910591435.1,987859,Acronicta aceris,2021-07-06,Chromosome,latest,na,haploid,Full,ilAcrAcer1.1,current,466369003,466365803,32,45
+GCA_910591495.1,987859,Acronicta aceris,2021-07-07,Contig,replaced,2022-01-26,alternate-pseudohaplotype,Full,ilAcrAcer1.1 alternate haplotype,historical,466365803,466365803,44,44
+GCA_910591495.2,987859,Acronicta aceris,2022-01-24,Contig,latest,na,alternate-pseudohaplotype,Full,ilAcrAcer1.2 alternate haplotype,current,403587884,403587884,994,994
+GCA_964056265.1,987860,Acronicta alni,2024-05-16,Scaffold,latest,na,haploid,Full,ilAcrAlni1.hap2.1,current,472856285,472838285,131,221
+GCA_964056405.1,987860,Acronicta alni,2024-05-16,Chromosome,latest,na,haploid,Full,ilAcrAlni1.hap1.1,current,470370600,470353200,252,339
+GCA_947256265.1,987862,Acronicta leporina,2022-11-05,Chromosome,latest,na,haploid,Full,ilAcrLepo1.1,current,465575723,465568123,34,72
+GCA_947256475.1,987862,Acronicta leporina,2022-11-05,Contig,latest,na,alternate-pseudohaplotype,Full,ilAcrLepo1.1 alternate haplotype,current,421000426,421000426,256,256
+GCA_946251945.1,987865,Acronicta psi,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilAcrPsix1.1 alternate haplotype,current,402064912,402064912,146,146
+GCA_946251955.1,987865,Acronicta psi,2022-09-12,Chromosome,latest,na,haploid,Full,ilAcrPsix1.1,current,404684940,404684740,32,33
+GCA_914767685.1,987866,Agrochola circellaris,2021-09-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrCirc1.1 alternate haplotype,current,571928833,571928833,139,139
+GCA_914767755.1,987866,Agrochola circellaris,2021-09-16,Chromosome,latest,na,haploid,Full,ilAgrCirc1.1,current,572147337,572145737,34,39
+GCA_949152395.1,987869,Agrochola litura,2023-03-11,Chromosome,latest,na,haploid,Full,ilAgrLitu1.1,current,772176219,772155819,58,160
+GCA_949152425.1,987869,Agrochola litura,2023-04-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrLitu1.1 alternate haplotype,current,700496505,700496505,2170,2170
+GCA_947364295.1,987870,Agrochola lota,2022-11-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrLota1.1 alternate haplotype,current,623472971,623472971,651,651
+GCA_947364205.1,987870,Agrochola lota,2022-12-04,Chromosome,latest,na,haploid,Full,ilAgrLota1.1,current,636702707,636690907,36,95
+GCA_963680765.1,987871,Agrochola lychnidis,2023-12-09,Chromosome,latest,na,haploid,Full,ilAgrLych1.1,current,799200293,799183493,45,129
+GCA_963680755.1,987871,Agrochola lychnidis,2023-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrLych1.1 alternate haplotype,current,747563162,747563162,2384,2384
+GCA_916701695.1,987872,Agrochola macilenta,2021-11-13,Chromosome,latest,na,haploid,Full,ilAgrMaci1.1,current,683208122,683198522,35,65
+GCA_916701705.1,987872,Agrochola macilenta,2021-11-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrMaci1.1 alternate haplotype,current,644112804,644112804,1259,1259
+GCA_947507765.1,987875,Amphipoea lucens,2022-12-04,Contig,latest,na,alternate-pseudohaplotype,Full,ilAmpLuce6.1 alternate haplotype,current,641437241,641437241,723,723
+GCA_947508005.1,987875,Amphipoea lucens,2022-12-07,Chromosome,latest,na,haploid,Full,ilAmpLuce6.1,current,647703034,647689834,42,108
+GCA_945859585.1,987876,Amphipoea oculea,2022-09-13,Contig,latest,na,alternate-pseudohaplotype,Full,ilAmpOcul1.1 alternate haplotype,current,530568238,530568238,453,453
+GCA_945859645.1,987876,Amphipoea oculea,2022-09-13,Chromosome,latest,na,haploid,Full,ilAmpOcul1.1,current,669248832,669246032,39,53
+GCA_910594945.1,987877,Amphipyra berbera,2021-07-07,Chromosome,replaced,2022-02-13,haploid,Full,ilAmpBerb1.1,historical,582314631,582313431,33,39
+GCA_910595045.1,987877,Amphipyra berbera,2021-07-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilAmpBerb1.1 alternate haplotype,current,579408172,579408172,221,221
+GCA_910594945.2,987877,Amphipyra berbera,2022-02-09,Chromosome,latest,na,haploid,Full,ilAmpBerb1.2,current,582289898,582288698,32,38
+GCA_947507555.1,987880,Apamea epomidion,2022-12-04,Contig,latest,na,alternate-pseudohaplotype,Full,ilApaEpom1.1 alternate haplotype,current,580616124,580616124,754,754
+GCA_947507525.1,987880,Apamea epomidion,2022-12-06,Chromosome,latest,na,haploid,Full,ilApaEpom1.1,current,624644460,624630260,36,107
+GCA_965234145.1,987881,Apamea lithoxylaea,2025-04-04,Scaffold,latest,na,haploid,Full,ilApaLith1.hap2.1,current,521258872,521206872,372,891
+GCA_965234015.1,987881,Apamea lithoxylaea,2025-04-06,Chromosome,latest,na,haploid,Full,ilApaLith1.hap1.1,current,577732613,577671813,623,1204
+GCA_964263905.1,987887,Apamea sublustris,2024-09-15,Chromosome,latest,na,haploid,Full,ilApaSubl1.hap1.1,current,646440770,646417970,88,202
+GCA_964264035.1,987887,Apamea sublustris,2024-09-15,Scaffold,latest,na,haploid,Full,ilApaSubl1.hap2.1,current,646565989,646546989,86,181
+GCA_965117165.1,987889,Atolmis rubricollis,2025-01-25,Scaffold,latest,na,haploid,Full,ilAtoRubr1.hap2.1,current,585853922,585845822,108,169
+GCA_965117225.1,987889,Atolmis rubricollis,2025-01-25,Chromosome,latest,na,haploid,Full,ilAtoRubr1.hap1.1,current,647875780,647849980,82,229
+GCA_964264215.1,987891,Autographa bractea,2024-09-15,Scaffold,latest,na,haploid,Full,ilAutBrac1.hap2.1,current,412704115,412679515,65,188
+GCA_964264225.1,987891,Autographa bractea,2024-09-15,Chromosome,latest,na,haploid,Full,ilAutBrac1.hap1.1,current,412445785,412418785,81,216
+GCA_905475315.1,987893,Autographa pulchrina,2021-04-15,Chromosome,latest,na,haploid,Full,ilAutPulc1.1,current,426225690,426209890,135,213
+GCA_905475435.1,987893,Autographa pulchrina,2021-06-17,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAutPulc1.1 alternate haplotype,current,389313284,389312447,1100,1112
+GCA_932526345.1,987895,Caradrina clavipalpis,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilCarClav1.1 alternate haplotype,current,472004536,472004536,144,144
+GCA_932526535.1,987895,Caradrina clavipalpis,2022-03-23,Chromosome,latest,na,haploid,Full,ilCarClav1.1,current,474181573,474180973,31,34
+GCA_964276825.1,987900,Cerura vinula,2024-10-25,Scaffold,latest,na,haploid,Full,ilCerVinu1.hap2.1,current,688274020,688220220,59,328
+GCA_964276795.1,987900,Cerura vinula,2024-10-28,Chromosome,latest,na,haploid,Full,ilCerVinu1.hap1.1,current,690591562,690531962,69,367
+GCA_965151675.1,987901,Charanyca trigrammica,2025-02-15,Chromosome,latest,na,haploid,Full,ilChaTrig1.hap1.1,current,546429361,546414161,38,171
+GCA_965151685.1,987901,Charanyca trigrammica,2025-02-15,Scaffold,latest,na,haploid,Full,ilChaTrig1.hap2.1,current,546584066,546572166,58,176
+GCA_905475355.1,987902,Clostera curtula,2021-04-07,Chromosome,replaced,2022-03-07,haploid,Full,ilCloCurt1.1,historical,512665902,512633502,30,141
+GCA_905475325.1,987902,Clostera curtula,2021-04-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilCloCurt1.1 alternate haplotype,current,461785041,461784041,1277,1279
+GCA_905475355.2,987902,Clostera curtula,2022-02-02,Chromosome,latest,na,haploid,Full,ilCloCurt1.2,current,512665902,512633502,30,141
+GCA_965285995.1,987903,Colocasia coryli,2025-06-06,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilColCory3.1 alternate haplotype,current,757389145,757345745,661,1083
+GCA_965285835.1,987903,Colocasia coryli,2025-06-07,Chromosome,latest,na,haploid,Full,ilColCory3.1,current,768610949,768608149,62,81
+GCA_965278255.1,987905,Conistra ligula,2025-05-07,Scaffold,latest,na,haploid,Full,ilConLigu1.hap2.1,current,798380416,798370191,95,163
+GCA_965278235.1,987905,Conistra ligula,2025-05-08,Chromosome,latest,na,haploid,Full,ilConLigu1.hap1.1,current,800773215,800763415,67,128
+GCA_965218505.1,987907,Cosmia affinis,2025-03-23,Scaffold,latest,na,haploid,Full,ilCosAffi1.hap2.1,current,704847293,704835993,56,167
+GCA_965218605.1,987907,Cosmia affinis,2025-03-23,Chromosome,latest,na,haploid,Full,ilCosAffi1.hap1.1,current,705846216,705831716,48,170
+GCA_946251865.1,987909,Cosmia pyralina,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilCosPyra2.1 alternate haplotype,current,787883141,787883141,2901,2901
+GCA_946251885.1,987909,Cosmia pyralina,2022-09-12,Chromosome,latest,na,haploid,Full,ilCosPyra2.1,current,803261471,803234671,50,184
+GCA_964341545.1,987910,Cryphia algae,2024-11-29,Chromosome,latest,na,haploid,Full,ilCryAlga1.hap1.1,current,881987931,881946331,79,287
+GCA_964341565.1,987910,Cryphia algae,2024-11-29,Chromosome,latest,na,haploid,Full,ilCryAlga1.hap2.1,current,818190721,818158521,130,291
+GCA_946251805.1,987918,Cybosia mesomella,2022-09-12,Chromosome,latest,na,haploid,Full,ilCybMeso1.1,current,947567172,947535372,51,210
+GCA_946251875.1,987918,Cybosia mesomella,2022-09-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilCybMeso1.1 alternate haplotype,current,929899041,929899041,3895,3895
+GCA_963555655.1,987919,Dasypolia templi,2023-10-05,Contig,latest,na,alternate-pseudohaplotype,Full,ilDasTemp1.1 alternate haplotype,current,819460561,819460561,1337,1337
+GCA_963555695.1,987919,Dasypolia templi,2023-10-05,Chromosome,latest,na,haploid,Full,ilDasTemp1.1,current,855270231,855256231,72,142
+GCA_949125395.1,987922,Diaphora mendica,2023-03-11,Chromosome,latest,na,haploid,Full,ilDiaMend1.1,current,748667298,748652898,59,131
+GCA_949125405.1,987922,Diaphora mendica,2023-04-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilDiaMend1.1 alternate haplotype,current,741130702,741130702,1457,1457
+GCA_949774965.1,987923,Diarsia brunnea,2023-04-07,Chromosome,latest,na,haploid,Full,ilDiaBrun1.1,current,586774993,586754993,52,152
+GCA_949774955.1,987923,Diarsia brunnea,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilDiaBrun1.1 alternate haplotype,current,571919242,571919242,706,706
+GCA_949316265.1,987924,Diarsia mendica,2023-03-10,Chromosome,latest,na,haploid,Full,ilDiaMeni1.1,current,727937164,727913764,34,151
+GCA_949316465.1,987924,Diarsia mendica,2023-04-09,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilDiaMeni1.1 alternate haplotype,current,710916557,710915957,488,491
+GCA_932274355.1,987925,Diarsia rubi,2022-03-05,Contig,latest,na,alternate-pseudohaplotype,Full,ilDiaRubi1.1 alternate haplotype,current,575521489,575521489,409,409
+GCA_932274075.1,987925,Diarsia rubi,2022-03-10,Chromosome,latest,na,haploid,Full,ilDiaRubi1.1,current,624913938,624911538,34,46
+GCA_947459995.1,987926,Diloba caeruleocephala,2022-12-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilDilCaer1.1 alternate haplotype,current,746774156,746774156,2559,2559
+GCA_947459985.1,987926,Diloba caeruleocephala,2022-12-06,Chromosome,latest,na,haploid,Full,ilDilCaer1.1,current,762516417,762496417,36,136
+GCA_949126895.1,987929,Eilema caniola,2023-04-08,Chromosome,latest,na,haploid,Full,ilEilCani1.1,current,781734843,781718243,51,134
+GCA_949126945.1,987929,Eilema caniola,2023-04-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEilCani1.1 alternate haplotype,current,605527751,605527731,1506,1507
+GCA_964656345.1,987930,Elaphria venustula,2025-01-02,Chromosome,latest,na,haploid,Full,ilElaVenu1.hap1.1,current,570284602,570264202,131,233
+GCA_964656305.1,987930,Elaphria venustula,2025-01-03,Scaffold,latest,na,haploid,Full,ilElaVenu1.hap2.1,current,522658231,522642031,93,174
+GCA_965378805.1,987931,Enargia paleacea,2025-06-28,Chromosome,latest,na,haploid,Full,ilEnaPale1.hap1.1,current,813659180,813654380,107,131
+GCA_965378825.1,987931,Enargia paleacea,2025-07-04,Chromosome,latest,na,haploid,Full,ilEnaPale1.hap2.1,current,813327192,813320192,73,108
+GCA_963859945.1,987932,Euplagia quadripunctaria,2023-12-17,Chromosome,latest,na,haploid,Full,ilEupQuad1.1,current,668383554,668032354,187,1943
+GCA_963859955.1,987932,Euplagia quadripunctaria,2023-12-17,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEupQuad1.1 alternate haplotype,current,504452407,504451007,5609,5616
+GCA_921956305.1,987933,Euplexia lucipara,2021-12-17,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupLuci1.1 alternate haplotype,current,643354249,643354249,1426,1426
+GCA_921972225.1,987933,Euplexia lucipara,2021-12-17,Chromosome,latest,na,haploid,Full,ilEupLuci1.1,current,661810392,661791692,71,127
+GCA_965178235.1,987934,Euproctis chrysorrhoea,2025-03-03,Chromosome,latest,na,haploid,Full,ilEupChry1.hap1.1,current,492140510,492122110,22,114
+GCA_965178075.1,987934,Euproctis chrysorrhoea,2025-03-04,Scaffold,latest,na,haploid,Full,ilEupChry1.hap2.1,current,492853178,492839378,39,108
+GCA_905147215.1,987935,Euproctis similis,2021-01-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilEupSimi1.1 alternate haplotype,current,494155770,494155770,333,333
+GCA_905147225.1,987935,Euproctis similis,2021-01-28,Chromosome,replaced,2022-02-02,haploid,Full,ilEupSimi1.1,historical,507633075,507628775,29,54
+GCA_905147225.2,987935,Euproctis similis,2022-02-02,Chromosome,latest,na,haploid,Full,ilEupSimi1.2,current,507633075,507628775,29,54
+GCA_977012635.1,987942,Furcula bifida,2025-11-07,Chromosome,latest,na,haploid,Full,ilFurBifi1.hap1.1,current,751710463,751673663,106,335
+GCA_977012745.1,987942,Furcula bifida,2025-11-07,Chromosome,latest,na,haploid,Full,ilFurBifi1.hap2.1,current,670650546,670638546,99,202
+GCA_911728485.1,987943,Furcula furcula,2021-07-28,Contig,replaced,2022-01-26,alternate-pseudohaplotype,Full,ilFurFurc1.1 alternate haplotype,historical,741426203,741426203,60,60
+GCA_911728495.1,987943,Furcula furcula,2021-08-05,Chromosome,latest,na,haploid,Full,ilFurFurc1.1,current,736105881,736097481,32,56
+GCA_911728485.2,987943,Furcula furcula,2022-01-25,Contig,latest,na,alternate-pseudohaplotype,Full,ilFurFurc1.2 alternate haplotype,current,725508705,725508705,1160,1160
+GCA_965152705.1,987945,Hada plebeja,2025-02-19,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilHadPleb2.1 alternate haplotype,current,621553627,621432427,576,1182
+GCA_965152725.1,987945,Hada plebeja,2025-02-19,Chromosome,latest,na,haploid,Full,ilHadPleb2.1,current,622247224,622226424,58,162
+GCA_965212155.1,987947,Hadena bicruris,2025-03-20,Scaffold,latest,na,haploid,Full,ilHadBicr1.hap2.1,current,626600456,626588756,83,192
+GCA_965212325.1,987947,Hadena bicruris,2025-03-20,Chromosome,latest,na,haploid,Full,ilHadBicr1.hap1.1,current,689558701,689545601,125,245
+GCA_907164865.1,987953,Hemaris fuciformis,2021-05-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,iHemFuc1.1 alternate haplotype,current,392415368,392415246,262,267
+GCA_907164795.1,987953,Hemaris fuciformis,2021-05-17,Chromosome,latest,na,haploid,Full,iHemFuc1.1,current,448837683,448823031,42,89
+GCA_949316365.1,987956,Hoplodrina blanda,2023-03-10,Chromosome,latest,na,haploid,Full,ilHopBlan1.1,current,463994746,463988946,32,61
+GCA_949316325.1,987956,Hoplodrina blanda,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilHopBlan1.1 alternate haplotype,current,465232112,465232112,271,271
+GCA_951799375.1,987961,Hyppa rectilinea,2023-05-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilHypRect1.1 alternate haplotype,current,563295396,563295396,698,698
+GCA_951799385.1,987961,Hyppa rectilinea,2023-05-27,Chromosome,latest,na,haploid,Full,ilHypRect1.1,current,569621701,569606501,44,120
+GCA_965282485.1,987962,Ipimorpha retusa,2025-05-17,Chromosome,latest,na,haploid,Full,ilIpiRetu1.hap2.1,current,684751946,684746646,81,120
+GCA_965282495.1,987962,Ipimorpha retusa,2025-05-17,Chromosome,latest,na,haploid,Full,ilIpiRetu1.hap1.1,current,731275030,731264030,71,141
+GCA_958294965.1,987968,Leucania comma,2023-07-06,Contig,latest,na,alternate-pseudohaplotype,Full,ilLeuComm1.1 alternate haplotype,current,675766663,675766663,1017,1017
+GCA_958295575.1,987968,Leucania comma,2023-07-06,Chromosome,latest,na,haploid,Full,ilLeuComm1.1,current,751733995,751713595,53,155
+GCA_965615885.1,987969,Leucania obsoleta,2025-07-07,Scaffold,latest,na,haploid,Full,ilLeuObso1.hap2.1,current,712596130,712594630,60,75
+GCA_965615905.1,987969,Leucania obsoleta,2025-07-08,Chromosome,latest,na,haploid,Full,ilLeuObso1.hap1.1,current,716097837,716095537,96,117
+GCA_948473405.1,987973,Lithophane ornitopus,2023-02-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilLitOrni1.1 alternate haplotype,current,502702510,502702510,384,384
+GCA_948473465.1,987973,Lithophane ornitopus,2023-02-03,Chromosome,latest,na,haploid,Full,ilLitOrni1.1,current,508596170,508584570,36,94
+GCA_963576435.1,987974,Lithosia quadra,2023-11-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilLitQuad1.1 alternate haplotype,current,455371661,455371661,97,97
+GCA_963576445.1,987974,Lithosia quadra,2023-11-03,Chromosome,latest,na,haploid,Full,ilLitQuad1.1,current,456269832,456256432,43,110
+GCA_950005095.1,987975,Lycophotia porphyrea,2023-04-29,Contig,latest,na,alternate-pseudohaplotype,Full,ilLycPorp1.1 alternate haplotype,current,539209341,539209341,360,360
+GCA_950005105.1,987975,Lycophotia porphyrea,2023-05-01,Chromosome,latest,na,haploid,Full,ilLycPorp1.1,current,542404843,542394043,32,86
+GCA_936440415.1,987977,Meganola albula,2022-04-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilMegAlbu1.1 alternate haplotype,current,360425271,360425271,486,486
+GCA_936450015.1,987977,Meganola albula,2022-05-03,Chromosome,latest,na,haploid,Full,ilMegAlbu1.1,current,405246355,405242255,34,47
+GCA_965276985.1,987978,Meganola strigula,2025-05-03,Chromosome,latest,na,haploid,Full,ilMegStri1.hap1.1,current,498429944,498423444,95,144
+GCA_965277205.1,987978,Meganola strigula,2025-05-03,Chromosome,latest,na,haploid,Full,ilMegStri1.hap2.1,current,473820258,473816458,175,212
+GCA_947386145.1,987979,Melanchra persicariae,2022-11-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilMelPers1.1 alternate haplotype,current,626669483,626669483,609,609
+GCA_947386135.1,987979,Melanchra persicariae,2022-12-04,Chromosome,latest,na,haploid,Full,ilMelPers1.1,current,647895792,647883392,45,107
+GCA_933228765.1,987980,Miltochrista miniata,2022-03-23,Chromosome,latest,na,haploid,Full,ilMilMini2.1,current,1056986632,1056972015,109,183
+GCA_933228775.1,987980,Miltochrista miniata,2022-03-23,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilMilMini2.1 alternate haplotype,current,1000713683,1000713466,1603,1605
+GCA_929112965.1,987983,Mythimna albipuncta,2022-02-09,Chromosome,latest,na,haploid,Full,ilMytAlbi1.1,current,698550901,698548901,33,40
+GCA_929113785.1,987983,Mythimna albipuncta,2022-02-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilMytAlbi1.1 alternate haplotype,current,704337577,704337577,216,216
+GCA_964503535.1,987984,Mythimna conigera,2024-12-09,Scaffold,latest,na,haploid,Full,ilMytConi1.hap2.1,current,849887922,849865122,74,188
+GCA_964503365.1,987984,Mythimna conigera,2025-03-05,Chromosome,latest,na,haploid,Full,ilMytConi1.hap1.1,current,850206511,850186911,62,160
+GCA_905147275.1,987985,Mythimna impura,2021-01-28,Scaffold,replaced,2022-11-07,alternate-pseudohaplotype,Full,ilMytImpu1.1 alternate haplotype,historical,975869290,975869029,1884,1887
+GCA_905147345.1,987985,Mythimna impura,2021-01-28,Chromosome,replaced,2022-02-16,haploid,Full,ilMytImpu1.1,historical,949116451,949104521,92,139
+GCA_905147345.2,987985,Mythimna impura,2022-02-13,Chromosome,replaced,2022-11-07,haploid,Full,ilMytImpu1.2,historical,949116451,949104521,92,139
+GCA_905147275.2,987985,Mythimna impura,2022-11-05,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilMytImpu1.3 alternate haplotype,current,960649792,960649531,1783,1786
+GCA_905147345.3,987985,Mythimna impura,2022-11-05,Chromosome,latest,na,haploid,Full,ilMytImpu1.3,current,935333665,935321735,57,104
+GCA_961205865.1,987986,Mythimna pallens,2023-07-28,Contig,latest,na,alternate-pseudohaplotype,Full,ilMytPall1.1 alternate haplotype,current,718909557,718909557,420,420
+GCA_961205895.1,987986,Mythimna pallens,2023-07-28,Chromosome,latest,na,haploid,Full,ilMytPall1.1,current,719084952,719072152,32,96
+GCA_949316375.1,987991,Mythimna vitellina,2023-03-10,Chromosome,latest,na,haploid,Full,ilMytVite1.1,current,726680363,726670963,39,86
+GCA_949316395.1,987991,Mythimna vitellina,2023-04-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilMytVite1.1 alternate haplotype,current,724562301,724562301,377,377
+GCA_963082645.1,987992,Noctua comes,2023-08-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilNocCome1.1 alternate haplotype,current,506543042,506543042,134,134
+GCA_963082995.1,987992,Noctua comes,2023-08-09,Chromosome,latest,na,haploid,Full,ilNocCome1.1,current,540720512,540719712,45,49
+GCA_910589295.1,987995,Noctua janthe,2021-07-07,Chromosome,latest,na,haploid,Full,ilNocJant1.1,current,532770789,532768589,32,40
+GCA_910589505.1,987995,Noctua janthe,2021-07-07,Contig,latest,na,alternate-pseudohaplotype,Full,ilNocJant1.1 alternate haplotype,current,527981379,527981379,839,839
+GCA_918843915.1,988002,Notodonta ziczac,2021-11-18,Chromosome,latest,na,haploid,Full,ilNotZicz1.1,current,352043103,352042003,51,55
+GCA_918843885.1,988002,Notodonta ziczac,2021-11-19,Contig,latest,na,alternate-pseudohaplotype,Full,ilNotZicz1.1 alternate haplotype,current,348921405,348921405,183,183
+GCA_963556505.1,988003,Nudaria mundana,2023-10-17,Contig,latest,na,alternate-pseudohaplotype,Full,ilNudMund1.1 alternate haplotype,current,635743967,635743967,1811,1811
+GCA_963556515.1,988003,Nudaria mundana,2023-10-17,Chromosome,latest,na,haploid,Full,ilNudMund1.1,current,643927113,643554313,138,2002
+GCA_947037095.1,988004,Nycteola revayana,2022-10-07,Chromosome,replaced,2023-12-09,haploid,Full,ilNycReva1.1,historical,621024446,621011246,43,109
+GCA_947038005.1,988004,Nycteola revayana,2022-10-08,Contig,replaced,2023-12-11,alternate-pseudohaplotype,Full,ilNycReva1.1 alternate haplotype,historical,621926855,621926855,499,499
+GCA_947037095.2,988004,Nycteola revayana,2023-12-09,Chromosome,latest,na,haploid,Full,ilNycReva1.2,current,621024246,621011246,44,109
+GCA_947038005.2,988004,Nycteola revayana,2023-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilNycReva1.2 alternate haplotype,current,621926855,621926855,499,499
+GCA_965239595.1,988005,Odontosia carmelita,2025-04-12,Chromosome,latest,na,haploid,Full,ilOdoCarm1.hap1.1,current,435056488,435055088,49,62
+GCA_965239665.1,988005,Odontosia carmelita,2025-04-12,Chromosome,latest,na,haploid,Full,ilOdoCarm1.hap2.1,current,434871832,434869532,32,54
+GCA_948474685.1,988008,Oligia latruncula,2023-02-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilOliLatr1.1 alternate haplotype,current,553155466,553155466,864,864
+GCA_948474745.1,988008,Oligia latruncula,2023-02-03,Chromosome,latest,na,haploid,Full,ilOliLatr1.1,current,564087821,564072621,33,109
+GCA_951800025.1,988009,Oligia strigilis,2023-05-27,Chromosome,latest,na,haploid,Full,ilOliStri1.1,current,626101425,625625025,962,3344
+GCA_951800045.1,988009,Oligia strigilis,2023-05-27,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilOliStri1.1 alternate haplotype,current,580251788,580251188,10436,10439
+GCA_964057195.1,988010,Orthosia cruda,2024-05-19,Chromosome,latest,na,haploid,Full,ilOrtCrud1.hap2.1,current,1229938701,1229814701,196,816
+GCA_964057205.1,988010,Orthosia cruda,2024-05-19,Chromosome,latest,na,haploid,Full,ilOrtCrud1.hap1.1,current,1254152034,1254029834,289,900
+GCA_948252205.1,988011,Orthosia incerta,2023-01-18,Chromosome,latest,na,haploid,Full,ilOrtInce1.1,current,946246642,946188242,163,455
+GCA_948253185.1,988011,Orthosia incerta,2023-01-18,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilOrtInce1.1 alternate haplotype,current,943094994,943091994,2014,2029
+GCA_977066695.1,988017,Peridea anceps,2025-11-27,Chromosome,latest,na,haploid,Full,ilPerAnce2.1,current,325577475,325576675,45,49
+GCA_977066545.1,988017,Peridea anceps,2025-11-28,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPerAnce2.1 alternate haplotype,current,303911416,303890316,301,507
+GCA_905404115.1,988018,Pheosia gnoma,2021-04-15,Chromosome,latest,na,haploid,Full,ilPheGnom1.1,current,271333527,271316527,38,101
+GCA_905404125.1,988018,Pheosia gnoma,2021-04-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPheGnom1.1 alternate haplotype,current,276440668,276440168,1619,1620
+GCA_905333125.1,988019,Pheosia tremula,2021-03-19,Chromosome,latest,na,haploid,Full,ilPheTrem1.1,current,290204870,290184970,37,106
+GCA_905333115.1,988019,Pheosia tremula,2021-03-20,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPheTrem1.1 alternate haplotype,current,295036384,295035884,1284,1285
+GCA_951329385.1,988024,Polia nebulosa,2023-05-11,Chromosome,latest,na,haploid,Full,ilPolNebu2.1,current,1011185818,1011145818,114,308
+GCA_951329505.1,988024,Polia nebulosa,2023-05-11,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPolNebu2.1 alternate haplotype,current,983302894,983302694,1754,1755
+GCA_964605245.1,988028,Ptilodon cucullina,2025-01-02,Scaffold,latest,na,haploid,Full,ilPtiCucu1.hap2.1,current,316730100,316717900,64,125
+GCA_964605925.1,988028,Ptilodon cucullina,2025-01-02,Chromosome,latest,na,haploid,Full,ilPtiCucu1.hap1.1,current,315328215,315316215,49,109
+GCA_964188145.1,988039,Spilosoma urticae,2024-06-19,Scaffold,latest,na,haploid,Full,ilSpiUrti1.hap2.1,current,564956504,564934304,94,205
+GCA_964188045.1,988039,Spilosoma urticae,2024-06-21,Chromosome,latest,na,haploid,Full,ilSpiUrti1.hap1.1,current,567063690,567042290,128,235
+GCA_943138005.1,988041,Tholera decimalis,2022-06-10,Scaffold,replaced,2022-10-26,alternate-pseudohaplotype,Full,ilThoDeci1.1 alternate haplotype,historical,1241647885,1241646085,3969,3978
+GCA_943138885.1,988041,Tholera decimalis,2022-06-10,Chromosome,replaced,2022-10-24,haploid,Full,ilThoDeci1.1,historical,1320939505,1320888705,71,325
+GCA_943138885.2,988041,Tholera decimalis,2022-10-20,Chromosome,latest,na,haploid,Full,ilThoDeci1.2,current,1334066527,1334021127,83,310
+GCA_943138005.2,988041,Tholera decimalis,2022-10-25,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilThoDeci1.2 alternate haplotype,current,1237757284,1237756284,4320,4325
+GCA_964341255.1,988044,Xestia baja,2024-11-23,Chromosome,latest,na,haploid,Full,ilXesBaja2.hap2.1,current,524334717,524319117,70,148
+GCA_964341265.1,988044,Xestia baja,2024-11-23,Chromosome,latest,na,haploid,Full,ilXesBaja2.hap1.1,current,584393306,584366706,52,185
+GCA_965113115.1,988045,Xestia castanea,2025-01-24,Chromosome,latest,na,haploid,Full,ilXesCast1.hap1.1,current,721776094,721727894,77,318
+GCA_965113175.1,988045,Xestia castanea,2025-01-24,Chromosome,latest,na,haploid,Full,ilXesCast1.hap2.1,current,685525249,685484449,135,339
+GCA_905147715.1,988049,Xestia xanthographa,2021-01-28,Chromosome,replaced,2021-10-24,haploid,Full,ilXesXant1.1,historical,933866612,933820470,60,301
+GCA_905147755.1,988049,Xestia xanthographa,2021-01-28,Scaffold,replaced,2021-10-24,alternate-pseudohaplotype,Full,ilXesXant1.1 alternate haplotype,historical,878413348,878409741,927,1033
+GCA_905147715.2,988049,Xestia xanthographa,2021-10-15,Chromosome,latest,na,haploid,Full,ilXesXant1.2,current,933866812,933820470,59,301
+GCA_905147755.2,988049,Xestia xanthographa,2021-10-15,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilXesXant1.2 alternate haplotype,current,878413348,878409741,927,1033
+GCA_913789905.1,988049,Xestia xanthographa,2021-11-12,Scaffold,suppressed,2022-03-11,haploid,Full,ilXesXant1.2 alternate haplotype,historical,878413348,878409741,927,1033
+GCA_913789945.1,988049,Xestia xanthographa,2021-11-12,Chromosome,suppressed,2022-03-11,haploid,Full,ilXesXant1.2,historical,933866812,933820470,59,301
+GCA_965275965.1,988050,Xylena vetusta,2025-05-02,Chromosome,latest,na,haploid,Full,ilXylVetu1.hap1.1,current,611088495,611085595,99,115
+GCA_965275975.1,988050,Xylena vetusta,2025-05-02,Scaffold,latest,na,haploid,Full,ilXylVetu1.hap2.1,current,608867227,608864827,72,89
+GCA_932294325.1,988056,Allophyes oxyacanthae,2022-03-10,Chromosome,latest,na,haploid,Full,ilAllOxya1.1,current,458464223,458462823,31,38
+GCA_932294395.1,988056,Allophyes oxyacanthae,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilAllOxya1.1 alternate haplotype,current,453482524,453482524,541,541
+GCA_947359415.1,988062,Antitype chi,2022-11-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilAntChix2.1 alternate haplotype,current,616439491,616439491,1571,1571
+GCA_947359405.1,988062,Antitype chi,2022-12-03,Chromosome,latest,na,haploid,Full,ilAntChix2.1,current,632202931,632188731,37,108
+GCA_977061925.1,988064,Aporophyla lutulenta,2025-11-15,Scaffold,latest,na,haploid,Full,ilApoLutu1.hap2.1,current,908701536,908688036,162,280
+GCA_977061935.1,988064,Aporophyla lutulenta,2025-11-15,Chromosome,latest,na,haploid,Full,ilApoLutu1.hap1.1,current,1001163483,1001150183,225,339
+GCA_947458395.1,988065,Aporophyla nigra,2022-12-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilApoNigr3.1 alternate haplotype,current,726703739,726703739,758,758
+GCA_947507805.1,988065,Aporophyla nigra,2022-12-07,Chromosome,latest,na,haploid,Full,ilApoNigr3.1,current,736874160,736862560,62,120
+GCA_965285895.1,988067,Arenostola phragmitidis,2025-06-06,Scaffold,latest,na,haploid,Full,ilArePhra2.hap2.1,current,648566272,648440272,1173,2276
+GCA_965285825.1,988067,Arenostola phragmitidis,2025-06-07,Chromosome,latest,na,haploid,Full,ilArePhra2.hap1.1,current,663624368,663611968,44,112
+GCA_949699075.1,988069,Asteroscopus sphinx,2023-03-24,Chromosome,latest,na,haploid,Full,ilAstSphi1.1,current,857339802,857313402,50,182
+GCA_949699085.1,988069,Asteroscopus sphinx,2023-04-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilAstSphi1.1 alternate haplotype,current,826568413,826568413,2510,2510
+GCA_905333075.1,988071,Atethmia centrago,2021-03-19,Chromosome,replaced,2021-04-01,haploid,Full,ilAteCent1.1,historical,926639817,926629517,44,79
+GCA_905332945.1,988071,Atethmia centrago,2021-03-21,Contig,latest,na,alternate-pseudohaplotype,Full,ilAteCent1.1 alternate haplotype,current,892083702,892083702,8321,8321
+GCA_905333075.2,988071,Atethmia centrago,2021-03-26,Chromosome,replaced,2022-02-02,haploid,Full,ilAteCent1.2,historical,926639817,926629517,44,79
+GCA_905333075.3,988071,Atethmia centrago,2022-02-02,Chromosome,latest,na,haploid,Full,ilAteCent1.3,current,926639817,926629517,44,79
+GCA_937001565.1,988081,Brachylomia viminalis,2022-04-30,Contig,replaced,2022-09-28,alternate-pseudohaplotype,Full,ilBraVimi1.1 alternate haplotype,historical,752477492,752477492,1330,1330
+GCA_937001585.1,988081,Brachylomia viminalis,2022-05-03,Chromosome,replaced,2022-12-05,haploid,Full,ilBraVimi1.1,historical,781421368,781412368,47,92
+GCA_937001565.2,988081,Brachylomia viminalis,2022-09-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilBraVimi1.2 alternate haplotype,current,752610802,752610802,1439,1439
+GCA_937001585.2,988081,Brachylomia viminalis,2022-09-22,Chromosome,latest,na,haploid,Full,ilBraVimi1.2,current,782229127,782221327,42,81
+GCA_963859965.1,988087,Ceramica pisi,2023-12-17,Chromosome,latest,na,haploid,Full,ilCerPisi1.1,current,732699946,732690746,66,112
+GCA_963859975.1,988087,Ceramica pisi,2023-12-17,Contig,latest,na,alternate-pseudohaplotype,Full,ilCerPisi1.1 alternate haplotype,current,736657865,736657865,634,634
+GCA_949152445.1,988089,Cerastis rubricosa,2023-03-10,Chromosome,latest,na,haploid,Full,ilCerRubr1.1,current,678693941,678679741,35,106
+GCA_949152405.1,988089,Cerastis rubricosa,2023-04-09,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilCerRubr1.1 alternate haplotype,current,664950718,664950518,410,411
+GCA_917490515.1,988106,Dryobotodes eremita,2021-10-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilDryErem1.1 alternate haplotype,current,664534381,664534381,596,596
+GCA_917490735.1,988106,Dryobotodes eremita,2021-10-15,Chromosome,latest,na,haploid,Full,ilDryErem1.1,current,709790899,709781399,67,104
+GCA_947579045.1,988114,Eugnorisma glareosa,2022-12-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilEugGlar6.1 alternate haplotype,current,622042413,622042413,946,946
+GCA_947578425.1,988114,Eugnorisma glareosa,2022-12-18,Chromosome,latest,na,haploid,Full,ilEugGlar6.1,current,630991255,630979455,47,106
+GCA_963669345.1,988118,Gortyna flavago,2023-12-09,Chromosome,latest,na,haploid,Full,ilGorFlav1.1,current,534001223,533990823,33,85
+GCA_963669325.1,988118,Gortyna flavago,2023-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilGorFlav1.1 alternate haplotype,current,504639212,504639212,984,984
+GCA_965225645.1,988124,Hecatera bicolorata,2025-03-28,Scaffold,latest,na,haploid,Full,ilHecBico1.hap2.1,current,581782378,581773078,102,195
+GCA_965226135.1,988124,Hecatera bicolorata,2025-03-28,Chromosome,latest,na,haploid,Full,ilHecBico1.hap1.1,current,584507146,584492546,77,196
+GCA_965196615.1,988133,Mormo maura,2025-03-09,Scaffold,latest,na,haploid,Full,ilMorMaur1.hap2.1,current,505512670,505504670,85,152
+GCA_965196665.1,988133,Mormo maura,2025-03-10,Chromosome,latest,na,haploid,Full,ilMorMaur1.hap1.1,current,504556308,504548308,47,113
+GCA_964261395.1,988141,Panolis flammea,2024-09-07,Chromosome,latest,na,haploid,Full,ilPanFlam1.hap1.1,current,709258800,709220400,77,269
+GCA_964261445.1,988141,Panolis flammea,2024-09-08,Scaffold,latest,na,haploid,Full,ilPanFlam1.hap2.1,current,713600478,713560278,100,301
+GCA_964277165.1,988145,Parastichtis suspecta,2024-10-25,Scaffold,latest,na,haploid,Full,ilParSusp1.hap2.1,current,869517933,869497933,92,192
+GCA_964277095.1,988145,Parastichtis suspecta,2024-10-28,Chromosome,latest,na,haploid,Full,ilParSusp1.hap1.1,current,868842739,868821739,59,164
+GCA_964662195.1,988148,Photedes minima,2025-01-02,Chromosome,latest,na,haploid,Full,ilPhoMini1.1,current,694659110,694657510,39,47
+GCA_964662255.1,988148,Photedes minima,2025-01-03,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPhoMini1.1 alternate haplotype,current,694572550,694474950,507,995
+GCA_951394295.1,988154,Polyploca ridens,2023-05-13,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilPolRide1.1 alternate haplotype,current,449347568,449347168,5395,5397
+GCA_951394255.1,988154,Polyploca ridens,2023-06-15,Chromosome,latest,na,haploid,Full,ilPolRide1.1,current,493564165,493263165,481,1986
+GCA_964505675.1,988156,Rhizedra lutosa,2024-12-08,Scaffold,latest,na,haploid,Full,ilRhiLuto1.hap2.1,current,591376753,591364553,70,131
+GCA_964504975.1,988156,Rhizedra lutosa,2025-03-05,Chromosome,latest,na,haploid,Full,ilRhiLuto1.hap1.1,current,651152838,651133838,68,163
+GCA_964057015.1,988158,Standfussiana lucernea,2024-05-18,Scaffold,latest,na,haploid,Full,ilStaLuce1.hap2.1,current,491009638,490900438,240,786
+GCA_964057025.1,988158,Standfussiana lucernea,2024-05-19,Chromosome,latest,na,haploid,Full,ilStaLuce1.hap1.1,current,553508831,553362031,479,1213
+GCA_964416535.1,988167,Trichiura crataegi,2024-12-05,Chromosome,latest,na,haploid,Full,ilTriCrat1.hap1.1,current,1112636323,1112597323,85,280
+GCA_964416835.1,988167,Trichiura crataegi,2024-12-05,Scaffold,latest,na,haploid,Full,ilTriCrat1.hap2.1,current,1115224364,1115187564,87,271
+GCA_927399495.1,988174,Luperina testacea,2022-01-21,Contig,latest,na,alternate-pseudohaplotype,Full,ilLupTest1.1 alternate haplotype,current,593701007,593701007,1360,1360
+GCA_927399505.1,988174,Luperina testacea,2022-02-03,Chromosome,latest,na,haploid,Full,ilLupTest1.1,current,601497093,601486567,34,68
+GCA_965178025.1,988176,Drymonia dodonaea,2025-03-03,Chromosome,latest,na,haploid,Full,ilDryDodo1.hap1.1,current,330514582,330505982,46,115
+GCA_965177995.1,988176,Drymonia dodonaea,2025-03-04,Scaffold,latest,na,haploid,Full,ilDryDodo1.hap2.1,current,331166224,331160624,49,105
+GCA_947859005.1,988178,Drymonia ruficornis,2023-01-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilDryRufi1.1 alternate haplotype,current,363089501,363089501,1959,1959
+GCA_947859195.1,988178,Drymonia ruficornis,2023-01-09,Chromosome,latest,na,haploid,Full,ilDryRufi1.1,current,369594427,369581427,30,95
+GCA_964304635.1,988179,Ptilophora plumigera,2024-11-07,Scaffold,latest,na,haploid,Full,ilPtiPlum1.hap2.1,current,345795263,345773048,59,170
+GCA_964304645.1,988179,Ptilophora plumigera,2024-11-07,Chromosome,latest,na,haploid,Full,ilPtiPlum1.hap1.1,current,347814659,347791044,90,208
+GCA_963555585.1,997289,Tethea ocularis,2023-10-02,Contig,latest,na,alternate-pseudohaplotype,Full,ilTetOcul2.1 alternate haplotype,current,331739803,331739803,651,651
+GCA_963555595.1,997289,Tethea ocularis,2023-10-02,Chromosome,latest,na,haploid,Full,ilTetOcul2.1,current,339127123,339123323,59,78
+GCA_948477245.1,997290,Thumatha senex,2023-02-03,Chromosome,latest,na,haploid,Full,ilThuSene1.1,current,810266827,810264827,78,88
+GCA_948576625.1,997290,Thumatha senex,2023-02-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilThuSene1.1 alternate haplotype,current,728334951,728334951,1094,1094
+GCA_965283265.1,997513,Macrochilo cribrumalis,2025-05-18,Scaffold,latest,na,haploid,Full,ilMacCrib3.hap2.1,current,847932383,847519934,5971,9958
+GCA_965284725.1,997513,Macrochilo cribrumalis,2025-05-31,Chromosome,latest,na,haploid,Full,ilMacCrib3.hap1.1,current,834590310,834522555,120,768
+GCA_965615675.1,997521,Moma alpium,2025-07-07,Scaffold,latest,na,haploid,Full,ilMomAlpi1.hap2.1,current,724139200,724128800,72,171
+GCA_965615795.1,997521,Moma alpium,2025-07-08,Chromosome,latest,na,haploid,Full,ilMomAlpi1.hap1.1,current,723463555,723452655,93,190
+GCA_954870645.1,997525,Agrotis clavis,2023-07-14,Chromosome,latest,na,haploid,Full,ilAgrClav1.1,current,751126655,751088255,101,293
+GCA_954871455.1,997525,Agrotis clavis,2023-07-16,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilAgrClav1.1 alternate haplotype,current,737258520,737257920,692,695
+GCA_951799955.1,997526,Apamea anceps,2023-05-27,Chromosome,latest,na,haploid,Full,ilApaAnce1.1,current,615777381,615765181,45,106
+GCA_951799985.1,997526,Apamea anceps,2023-05-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilApaAnce1.1 alternate haplotype,current,611075553,611075553,1099,1099
+GCA_963853775.1,997532,Xanthia togata,2023-12-12,Chromosome,latest,na,haploid,Full,ilXanToga5.1,current,799506577,799495777,46,100
+GCA_963853785.1,997532,Xanthia togata,2023-12-12,Contig,latest,na,alternate-pseudohaplotype,Full,ilXanToga5.1 alternate haplotype,current,794352172,794352172,415,415
+GCA_947363655.1,997537,Lithophane semibrunnea,2022-11-27,Contig,latest,na,alternate-pseudohaplotype,Full,ilLitSemi2.1 alternate haplotype,current,500955303,500955303,1524,1524
+GCA_947363905.1,997537,Lithophane semibrunnea,2022-12-04,Chromosome,latest,na,haploid,Full,ilLitSemi2.1,current,557989272,557940272,43,288
+GCA_947522845.1,997538,Lithophane socia,2022-12-04,Contig,latest,na,alternate-pseudohaplotype,Full,ilLitSoci1.1 alternate haplotype,current,484178456,484178456,317,317
+GCA_947522985.1,997538,Lithophane socia,2022-12-07,Chromosome,latest,na,haploid,Full,ilLitSoci1.1,current,489329867,489320267,36,84
+GCA_910589285.1,997540,Mythimna ferrago,2021-07-07,Chromosome,replaced,2022-02-13,haploid,Full,ilMytFerr1.1,historical,861026674,861022274,46,62
+GCA_910589535.1,997540,Mythimna ferrago,2021-07-07,Contig,replaced,2022-02-13,alternate-pseudohaplotype,Full,ilMytFerr1.1 alternate haplotype,historical,878306880,878306880,58,58
+GCA_910589285.2,997540,Mythimna ferrago,2022-02-09,Chromosome,latest,na,haploid,Full,ilMytFerr1.2,current,860973034,860968634,44,60
+GCA_910589535.2,997540,Mythimna ferrago,2022-02-09,Contig,latest,na,alternate-pseudohaplotype,Full,ilMytFerr1.2 alternate haplotype,current,784265446,784265446,272,272
+GCA_947563345.1,997542,Orthosia gracilis,2022-12-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilOrtGrac1.1 alternate haplotype,current,710850498,710850498,555,555
+GCA_947562075.1,997542,Orthosia gracilis,2022-12-13,Chromosome,latest,na,haploid,Full,ilOrtGrac1.1,current,715533550,715519150,19,91
+GCA_941918865.1,997545,Xestia sexstrigata,2022-06-10,Contig,replaced,2022-10-09,alternate-pseudohaplotype,Full,ilXesSexs1.1 alternate haplotype,historical,601866086,601866086,1424,1424
+GCA_941918905.1,997545,Xestia sexstrigata,2022-06-10,Chromosome,replaced,2022-12-05,haploid,Full,ilXesSexs1.1,historical,638604267,638576667,33,171
+GCA_941918865.2,997545,Xestia sexstrigata,2022-10-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilXesSexs1.2 alternate haplotype,current,604578328,604578328,867,867
+GCA_941918905.2,997545,Xestia sexstrigata,2022-10-08,Chromosome,latest,na,haploid,Full,ilXesSexs1.2,current,638317840,638305440,41,103
+GCA_916611985.1,997551,Mesoligia furuncula,2021-09-30,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilMesFuru1.1 alternate haplotype,current,870828391,870827891,1136,1137
+GCA_916614155.1,997551,Mesoligia furuncula,2021-10-01,Chromosome,latest,na,haploid,Full,ilMesFuru1.1,current,889612040,889512740,93,423
+GCA_964260665.1,1007708,Pseudopanthera macularia,2024-09-05,Chromosome,latest,na,haploid,Full,ilPseMacu1.hap1.1,current,717874848,717811248,103,421
+GCA_964260615.1,1007708,Pseudopanthera macularia,2024-09-06,Scaffold,latest,na,haploid,Full,ilPseMacu1.hap2.1,current,650900283,650864483,84,263
+GCA_907165255.1,1101072,Zeuzera pyrina,2021-05-15,Contig,latest,na,alternate-pseudohaplotype,Full,ilZeuPyri1.1 alternate haplotype,current,668686171,668686171,3628,3628
+GCA_907165235.1,1101072,Zeuzera pyrina,2021-05-17,Chromosome,latest,na,haploid,Full,ilZeuPyri1.1,current,686887975,686883875,36,46
+GCA_916610245.1,1101106,Griposia aprilina,2021-09-30,Contig,latest,na,alternate-pseudohaplotype,Full,ilGriApri1.1 alternate haplotype,current,680809608,680809608,2490,2490
+GCA_916610205.1,1101106,Griposia aprilina,2021-10-01,Chromosome,latest,na,haploid,Full,ilGriApri1.1,current,720411482,720400082,42,75
+GCA_936447275.1,1108569,Synanthedon andrenaeformis,2022-04-16,Contig,replaced,2022-09-28,alternate-pseudohaplotype,Full,ilSynAndr1.1 alternate haplotype,historical,319424310,319424310,2525,2525
+GCA_936446665.1,1108569,Synanthedon andrenaeformis,2022-05-03,Chromosome,replaced,2022-12-05,haploid,Full,ilSynAndr1.1,historical,348144338,348142338,32,42
+GCA_936446665.2,1108569,Synanthedon andrenaeformis,2022-09-22,Chromosome,latest,na,haploid,Full,ilSynAndr1.2,current,348371631,348368231,34,51
+GCA_936447275.2,1108569,Synanthedon andrenaeformis,2022-09-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilSynAndr1.2 alternate haplotype,current,320552992,320552992,2650,2650
+GCA_944738625.1,1108570,Synanthedon myopaeformis,2022-07-13,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilSynMyop1.1 alternate haplotype,current,277142348,277142331,2009,2010
+GCA_944738685.1,1108570,Synanthedon myopaeformis,2022-07-13,Chromosome,latest,na,haploid,Full,ilSynMyop1.1,current,295674245,295673807,32,36
+GCA_964276615.1,1178261,Earophila badiata,2024-10-25,Scaffold,latest,na,haploid,Full,ilEarBadi1.hap2.1,current,415505095,415495695,70,117
+GCA_964276565.1,1178261,Earophila badiata,2024-10-28,Chromosome,latest,na,haploid,Full,ilEarBadi1.hap1.1,current,417799980,417784780,75,151
+GCA_977012855.1,1219321,Coenobia rufa,2025-11-07,Chromosome,latest,na,haploid,Full,ilCoeRufa1.hap1.1,current,720595556,720585456,68,136
+GCA_977012645.1,1219321,Coenobia rufa,2025-11-08,Scaffold,latest,na,haploid,Full,ilCoeRufa1.hap2.1,current,722314750,722302550,54,137
+GCA_932294355.1,1337163,Aporophyla lueneburgensis,2022-03-11,Chromosome,latest,na,haploid,Full,ilApoLuen1.1,current,978291914,978280514,76,133
+GCA_932294405.1,1337163,Aporophyla lueneburgensis,2022-03-11,Contig,latest,na,alternate-pseudohaplotype,Full,ilApoLuen1.1 alternate haplotype,current,915863888,915863888,1843,1843
+GCA_977020085.1,1660658,Menophra abruptaria,2025-11-10,Scaffold,latest,na,haploid,Full,ilMenAbru1.hap2.1,current,428130576,428125876,84,126
+GCA_977020135.1,1660658,Menophra abruptaria,2025-11-10,Chromosome,latest,na,haploid,Full,ilMenAbru1.hap1.1,current,430223113,430216913,102,152
+GCA_918317495.1,1660703,Synanthedon vespiformis,2021-10-28,Chromosome,latest,na,haploid,Full,ilSynVesp1.1,current,287383648,287381148,31,39
+GCA_918305855.1,1660703,Synanthedon vespiformis,2021-11-18,Contig,latest,na,alternate-pseudohaplotype,Full,ilSynVesp1.1 alternate haplotype,current,248370841,248370841,1190,1190
+GCA_965154525.1,1734906,Catocala promissa,2025-02-28,Scaffold,latest,na,haploid,Full,ilCatProm1.hap2.1,current,703778426,703764126,96,237
+GCA_965154605.1,1734906,Catocala promissa,2025-02-28,Chromosome,latest,na,haploid,Full,ilCatProm1.hap1.1,current,743982325,743964125,154,322
+GCA_949775195.1,1804828,Diarsia dahlii,2023-04-07,Chromosome,latest,na,haploid,Full,ilDiaDahl1.1,current,682968571,682953771,36,110
+GCA_949775585.1,1804828,Diarsia dahlii,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilDiaDahl1.1 alternate haplotype,current,629625288,629625288,821,821
+GCA_943136025.1,1857961,Agrotis puta,2022-06-10,Chromosome,replaced,2022-12-05,haploid,Full,ilAgrPuta1.1,historical,523306009,523298609,36,73
+GCA_943137145.1,1857961,Agrotis puta,2022-06-10,Contig,replaced,2022-09-28,alternate-pseudohaplotype,Full,ilAgrPuta1.1 alternate haplotype,historical,515943653,515943653,1575,1575
+GCA_943136025.2,1857961,Agrotis puta,2022-09-22,Chromosome,latest,na,haploid,Full,ilAgrPuta1.2,current,522118748,522111348,34,71
+GCA_943137145.2,1857961,Agrotis puta,2022-09-22,Contig,latest,na,alternate-pseudohaplotype,Full,ilAgrPuta1.2 alternate haplotype,current,517468476,517468476,1847,1847
+GCA_977071825.1,1857962,Agrotis ripae,2025-12-05,Chromosome,latest,na,haploid,Full,ilAgrRipa1.hap1.1,current,952971717,952954817,149,266
+GCA_977071845.1,1857962,Agrotis ripae,2025-12-05,Scaffold,latest,na,haploid,Full,ilAgrRipa1.hap2.1,current,867060292,867048692,134,234
+GCA_965278165.1,1869728,Colostygia multistrigaria,2025-05-07,Scaffold,latest,na,haploid,Full,ilColMult2.hap2.1,current,504666945,504412045,5268,7708
+GCA_965278185.1,1869728,Colostygia multistrigaria,2025-05-08,Chromosome,latest,na,haploid,Full,ilColMult2.hap1.1,current,482724758,482698158,124,364
+GCA_965112525.1,1870000,Hypena obsitalis,2025-01-20,Chromosome,latest,na,haploid,Full,ilHypObsi1.hap1.1,current,541260224,541236024,142,263
+GCA_965112605.1,1870000,Hypena obsitalis,2025-01-23,Scaffold,latest,na,haploid,Full,ilHypObsi1.hap2.1,current,538030081,538007481,110,223
+GCA_949152455.1,1870035,Lithophane leautieri,2023-03-10,Chromosome,latest,na,haploid,Full,ilLitLeau1.1,current,521678522,521668722,44,93
+GCA_949152515.1,1870035,Lithophane leautieri,2023-04-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilLitLeau1.1 alternate haplotype,current,415105473,415105473,1108,1108
+GCA_976954475.1,1870055,Macaria carbonaria,2025-10-09,Chromosome,latest,na,haploid,Full,ilMacCarb1.hap1.1,current,343707682,343705082,51,67
+GCA_976954505.1,1870055,Macaria carbonaria,2025-10-26,Scaffold,latest,na,haploid,Full,ilMacCarb1.hap2.1,current,316953361,316952861,62,66
+GCA_963082925.1,1870138,Oligia fasciuncula,2023-08-08,Contig,latest,na,alternate-pseudohaplotype,Full,ilOliFasc1.1 alternate haplotype,current,565848891,565848891,1643,1643
+GCA_963082905.1,1870138,Oligia fasciuncula,2023-08-09,Chromosome,latest,na,haploid,Full,ilOliFasc1.1,current,617724152,617712152,37,97
+GCA_949987755.1,1870251,Polymixis flavicincta,2023-04-29,Contig,latest,na,alternate-pseudohaplotype,Full,ilPolFlav1.1 alternate haplotype,current,631601478,631601478,3044,3044
+GCA_949987655.1,1870251,Polymixis flavicincta,2023-05-03,Chromosome,latest,na,haploid,Full,ilPolFlav1.1,current,766569608,766553208,71,153
+GCA_948532955.1,1870252,Polymixis lichenea,2023-02-03,Contig,latest,na,alternate-pseudohaplotype,Full,ilPolLich1.1 alternate haplotype,current,570480996,570480996,4457,4457
+GCA_949091785.1,1870252,Polymixis lichenea,2023-02-03,Chromosome,latest,na,haploid,Full,ilPolLich1.1,current,716679281,716663881,40,117
+GCA_935412865.1,1870430,Xylocampa areola,2022-04-16,Contig,latest,na,alternate-pseudohaplotype,Full,ilXylAreo1.1 alternate haplotype,current,538771836,538771836,1517,1517
+GCA_935421205.1,1870430,Xylocampa areola,2022-04-28,Chromosome,latest,na,haploid,Full,ilXylAreo1.1,current,564553094,564551694,40,47
+GCA_949629135.1,1870628,Eremobia ochroleuca,2023-04-08,Chromosome,latest,na,haploid,Full,ilEreOchr1.1,current,625449678,625077678,277,2137
+GCA_949629145.1,1870628,Eremobia ochroleuca,2023-04-08,Scaffold,latest,na,alternate-pseudohaplotype,Full,ilEreOchr1.1 alternate haplotype,current,548902136,548901736,7019,7021
+GCA_964656205.1,1870664,Leucochlaena oditis,2025-01-02,Chromosome,latest,na,haploid,Full,ilLeuOdit1.hap1.1,current,649219851,649186251,140,308
+GCA_964656185.1,1870664,Leucochlaena oditis,2025-01-03,Scaffold,latest,na,haploid,Full,ilLeuOdit1.hap2.1,current,586778430,586765830,128,191
+GCA_964304455.1,1870689,Perconia strigillaria,2024-10-30,Chromosome,latest,na,haploid,Full,ilPerStri1.hap1.1,current,470588971,470573571,65,142
+GCA_964304465.1,1870689,Perconia strigillaria,2024-10-30,Scaffold,latest,na,haploid,Full,ilPerStri1.hap2.1,current,447105863,447092463,45,112
+GCA_976225715.1,1870735,Trigonophora flammea,2025-10-11,Chromosome,latest,na,haploid,Full,ilTriFlam1.hap1.1,current,779587383,779575983,94,159
+GCA_976236555.1,1870735,Trigonophora flammea,2025-10-27,Scaffold,latest,na,haploid,Full,ilTriFlam1.hap2.1,current,779199163,779182063,77,171
+GCA_976914395.1,1906381,Eupithecia pygmaeata,2025-10-08,Chromosome,latest,na,haploid,Full,ilEupPygm1.hap1.1,current,333232216,333232216,53,53
+GCA_976917215.1,1906381,Eupithecia pygmaeata,2025-10-26,Scaffold,latest,na,haploid,Full,ilEupPygm1.hap2.1,current,333582965,333582765,44,45

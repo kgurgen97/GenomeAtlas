@@ -1,0 +1,11 @@
+{
+  "title": "GenomeAtlas: ecological and phylogenetic representation in British macromoth genome collections",
+  "description": "Analysis code and derived inputs for studying the representation of British macromoths in public genome collections. The software reconstructs assembly coverage, standardises site occupancy across diet and habitat groups, and tests selection strategies using regional records, random forests and phylogenetic coverage. The MIT licence applies to the authors' code. See SOURCES.md for dataset attribution and terms.",
+  "creators": [
+    {"name":"Karapetyan, Gurgen","orcid":"0009-0005-5509-2576","affiliation":"Armenian National Agrarian University and Institute of Zoology, Scientific Center of Zoology and Hydroecology, National Academy of Sciences of the Republic of Armenia"},
+    {"name":"Karapetyan, Gevorg","orcid":"0009-0005-5899-3353","affiliation":"Faculty of Agrarian Engineering, Armenian National Agrarian University"}
+  ],
+  "license":"MIT",
+  "upload_type":"software",
+  "keywords":["Lepidoptera","ecology","genome assemblies","phylogenetic coverage","machine learning"]
+}

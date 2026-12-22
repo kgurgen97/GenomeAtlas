@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the archived software version used for your analysis."
+title: "GenomeAtlas: ecological and phylogenetic representation in British macromoth genome collections"
+authors:
+  - family-names: Karapetyan
+    given-names: Gurgen
+    orcid: "https://orcid.org/0009-0005-5509-2576"
+  - family-names: Karapetyan
+    given-names: Gevorg
+    orcid: "https://orcid.org/0009-0005-5899-3353"
+version: "1.0.0"
+type: software
+license: MIT
+repository-code: "https://github.com/kgurgen97/GenomeAtlas"
+abstract: "Analysis code and derived inputs for assessing representation in public genome collections. The workflow compares occupancy across diet and habitat classes, reconstructs assembly coverage over time and evaluates species selection using field records, machine learning and phylogenetic coverage."
+keywords:
+  - Lepidoptera
+  - biodiversity
+  - genome assemblies
+  - sampling bias
+  - machine learning
